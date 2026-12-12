@@ -57,6 +57,7 @@ const OPSI = {
     ['penuh waktu', 'Penuh waktu', 'Karyawan tetap atau program MT'],
     ['kontrak', 'Kontrak', 'Durasi tertentu, misal 6 sampai 12 bulan'],
     ['magang', 'Magang', 'Internship buat nambah pengalaman'],
+    ['paruh waktu', 'Paruh waktu & freelance', 'Ngajar les, part time, atau proyek lepas'],
   ],
 }
 const LBL = Object.fromEntries(Object.entries(OPSI).map(([k, v]) => [k, Object.fromEntries(v.map(x => [x[0], x[1]]))]))
