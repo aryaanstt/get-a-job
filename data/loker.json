@@ -1,5 +1,5 @@
 {
-  "diperbarui": "2026-12-11",
+  "diperbarui": "2026-12-12",
   "loker": [
     {
       "id": "bca-mt-2026-b2",
@@ -8619,6 +8619,416 @@
       "bidang": [],
       "jenis_kerja": [
         "admin"
+      ],
+      "wilayah": [
+        "jabodetabek"
+      ]
+    },
+    {
+      "id": "amartha-functional-tester",
+      "perusahaan": "PT Bumi Amartha Teknologi Mandiri (Amartha)",
+      "program": "Functional Tester",
+      "jalur": [],
+      "kategori": "Fintech",
+      "lokasi": "Jakarta Pusat",
+      "untuk": "Fresh graduate S1 IT, Ilmu Komputer, Sistem Informasi, atau bidang terkait yang pernah magang QA",
+      "syarat": [
+        "Fresh graduate IT, Computer Science, Information Systems, atau bidang terkait",
+        "Pengalaman magang di Quality Assurance / Software Testing minimal 6 bulan",
+        "Bisa bikin test case yang rapi dan jalanin end-to-end testing (fungsional, regression) plus lapor bug dengan benar"
+      ],
+      "dibuka": "2026-12-11",
+      "deadline": "2027-02-08",
+      "catatan": "Penuh waktu. SIT, UAT, dan regression testing dari user story, kelola test case dan laporan bug, validasi data pakai SQL. Yang diminta pengalaman magang 6 bulan, bukan pengalaman kerja. Gaji ga tertulis. Daftar lewat Kalibrr.",
+      "link": "https://www.kalibrr.com/id-ID/c/pt-bumi-amartha-teknologi-mandiri/jobs/276830/functional-tester",
+      "status": "perlu dicek",
+      "dicek": "Kalibrr, 12 Des 2026",
+      "fresh_grad": true,
+      "sumber": "Kalibrr",
+      "tipe": "penuh waktu",
+      "bidang": [
+        "it"
+      ],
+      "jenis_kerja": [
+        "lainnya"
+      ],
+      "wilayah": [
+        "jabodetabek"
+      ]
+    },
+    {
+      "id": "kompastv-youtube-data-analyst",
+      "perusahaan": "Kompas Gramedia (KompasTV)",
+      "program": "Youtube Data Analyst",
+      "jalur": [],
+      "kategori": "Media",
+      "lokasi": "Palmerah, Jakarta Barat",
+      "untuk": "S1 Statistik, Data Science, Sistem Informasi, Ilmu Komunikasi, atau bidang relevan dengan pengalaman 1 sampai 2 tahun",
+      "syarat": [
+        "S1 Statistik, Data Science, Sistem Informasi, Ilmu Komunikasi, atau bidang lain yang relevan",
+        "Pengalaman 1 sampai 2 tahun di analisis data, digital analytics, atau analisis performa konten",
+        "Bisa Excel atau Google Sheets, plus vidIQ, Tubular, dan Python",
+        "Paham YouTube Analytics dan metrik video (views, CTR, watch time, retensi, RPM)",
+        "Bisa riset kata kunci dan analisis konten kompetitor"
+      ],
+      "dibuka": "2026-12-10",
+      "deadline": "2027-03-30",
+      "catatan": "Kontrak. Minimal pengalaman 1 tahun, jadi cocoknya buat yang udah pernah magang atau kerja di analisis data/konten. Kalibrr ga menandai terbuka buat fresh grad. Daftar lewat Kalibrr.",
+      "link": "https://www.kalibrr.com/id-ID/c/kompas-gramedia/jobs/276760/youtube-data-analyst",
+      "status": "perlu dicek",
+      "dicek": "Kalibrr, 12 Des 2026",
+      "fresh_grad": false,
+      "sumber": "Kalibrr",
+      "tipe": "kontrak",
+      "bidang": [
+        "it",
+        "data",
+        "komunikasi"
+      ],
+      "jenis_kerja": [
+        "analis"
+      ],
+      "wilayah": [
+        "jabodetabek"
+      ]
+    },
+    {
+      "id": "kompastv-social-media-data-analyst",
+      "perusahaan": "Kompas Gramedia (KompasTV)",
+      "program": "Social Media Data Analyst",
+      "jalur": [],
+      "kategori": "Media",
+      "lokasi": "Palmerah, Jakarta Barat",
+      "untuk": "S1 Statistik, Data Science, Sistem Informasi, Ilmu Komunikasi, atau bidang relevan dengan pengalaman 1 sampai 2 tahun",
+      "syarat": [
+        "S1 Statistik, Data Science, Sistem Informasi, Ilmu Komunikasi, atau bidang lain yang relevan",
+        "Pengalaman 1 sampai 2 tahun di analisis data, digital analytics, atau analisis performa konten",
+        "Bisa Excel atau Google Sheets, plus vidIQ, Tubular, dan Python",
+        "Paham metrik performa konten media sosial",
+        "Bisa bikin laporan visual pakai Looker Studio, Power BI, atau Tableau"
+      ],
+      "dibuka": "2026-12-04",
+      "deadline": "2027-03-30",
+      "catatan": "Kontrak. Minimal pengalaman 1 tahun, jadi cocoknya buat yang udah pernah magang atau kerja di analisis data/konten. Kalibrr ga menandai terbuka buat fresh grad. Daftar lewat Kalibrr.",
+      "link": "https://www.kalibrr.com/id-ID/c/kompas-gramedia/jobs/276548/social-media-data-analyst",
+      "status": "perlu dicek",
+      "dicek": "Kalibrr, 12 Des 2026",
+      "fresh_grad": false,
+      "sumber": "Kalibrr",
+      "tipe": "kontrak",
+      "bidang": [
+        "it",
+        "data",
+        "komunikasi"
+      ],
+      "jenis_kerja": [
+        "analis"
+      ],
+      "wilayah": [
+        "jabodetabek"
+      ]
+    },
+    {
+      "id": "rocketindo-bi-analyst",
+      "perusahaan": "Rocketindo",
+      "program": "Business Intelligence Analyst",
+      "jalur": [],
+      "kategori": "E-commerce enabler",
+      "lokasi": "Jakarta Pusat",
+      "untuk": "Jurusan dan lama pengalaman ga ditulis, LinkedIn menandai level Mid-Senior",
+      "syarat": [
+        "Jago alat dan teknik analisis data",
+        "Bisa ambil dan tafsirin data kompleks jadi insight yang bisa dipakai",
+        "Analitis, proaktif, dan komunikasi jelas",
+        "Pendidikan dan lama pengalaman ga ditulis"
+      ],
+      "dibuka": "2026-12-08",
+      "deadline": null,
+      "catatan": "Penuh waktu. Analisis performa bisnis, bikin dashboard dan laporan, kerja bareng tim marketing, operasi, dan pimpinan. Syaratnya ga nyebut tahun pengalaman, tapi LinkedIn menandai Mid-Senior, jadi cocoknya buat yang udah punya portofolio analisis data. Pelamar udah 200 lebih. Daftar lewat LinkedIn.",
+      "link": "https://id.linkedin.com/jobs/view/business-intelligence-analyst-at-rocketindo-4496842036",
+      "status": "perlu dicek",
+      "dicek": "LinkedIn Jobs, 12 Des 2026",
+      "fresh_grad": false,
+      "sumber": "LinkedIn Jobs",
+      "tipe": "penuh waktu",
+      "bidang": [],
+      "jenis_kerja": [
+        "analis"
+      ],
+      "wilayah": [
+        "jabodetabek"
+      ]
+    },
+    {
+      "id": "smart-coe-data-migration-intern",
+      "perusahaan": "Sinar Mas Agribusiness and Food (PT SMART Tbk)",
+      "program": "Center of Excellence (CoE) - Data Migration Intern",
+      "jalur": [],
+      "kategori": "Agribisnis",
+      "lokasi": "Jakarta Selatan",
+      "untuk": "Mahasiswa tingkat akhir atau fresh graduate Sistem Informasi, Ilmu Komputer, Data Science, Statistik, Teknik Industri, atau jurusan terkait",
+      "syarat": [
+        "Mahasiswa tingkat akhir atau fresh graduate Sistem Informasi, Ilmu Komputer, Data Science, Statistik, Teknik Industri, atau jurusan terkait",
+        "Mahir Excel (Pivot Table, VLOOKUP/XLOOKUP, Index Match, Data Validation)",
+        "Paham dasar database dan SQL jadi nilai tambah",
+        "Teliti dan kuat ngolah data dalam jumlah besar",
+        "Tertarik atau pernah kenal SAP S/4HANA jadi nilai tambah",
+        "Bisa mulai Januari 2027 dan komit magang minimal 6 bulan"
+      ],
+      "dibuka": "2026-12-07",
+      "deadline": null,
+      "catatan": "Magang berbayar (nominal ga tertulis), on-site. Ekstraksi, pembersihan, validasi, dan rekonsiliasi data sebelum migrasi sistem, bantu data mapping dan dokumentasi migrasi. Tenggat ga tertulis. Daftar lewat Dealls.",
+      "link": "https://dealls.com/loker/center-of-excellence-coe-data~pt-smart-tbk",
+      "status": "perlu dicek",
+      "dicek": "Dealls, 12 Des 2026",
+      "fresh_grad": true,
+      "sumber": "Dealls",
+      "tipe": "magang",
+      "bidang": [
+        "teknik",
+        "it",
+        "data"
+      ],
+      "jenis_kerja": [
+        "analis"
+      ],
+      "wilayah": [
+        "jabodetabek"
+      ]
+    },
+    {
+      "id": "durianpay-qa-intern",
+      "perusahaan": "Durianpay",
+      "program": "QA Intern",
+      "jalur": [],
+      "kategori": "Fintech (payment gateway)",
+      "lokasi": "Jakarta Selatan (hybrid)",
+      "untuk": "Fresh graduate S1 Ilmu Komputer, Sistem Informasi, atau bidang terkait",
+      "syarat": [
+        "S1 Ilmu Komputer, Sistem Informasi, atau bidang terkait (atau pengalaman setara)",
+        "Paham dasar QA dan proses pengembangan software",
+        "Pernah pakai test management system (TestRail, Xray, Qase)",
+        "Kenal API testing dan web automation (Rest Assured, Jest, Cypress, Playwright, atau Selenium)",
+        "Paham pemrograman, SQL, Git, dan REST API",
+        "Pernah integrasiin automated test ke CI/CD"
+      ],
+      "dibuka": "2026-12-10",
+      "deadline": null,
+      "catatan": "Magang berbayar, hybrid. Bikin dan jalanin test case, exploratory dan regression testing, automated test di CI/CD, analisis hasil tes. Dealls menandai minimal fresh grad. Tenggat ga tertulis. Daftar lewat Dealls.",
+      "link": "https://dealls.com/loker/qa-intern-5~durianpay-1",
+      "status": "perlu dicek",
+      "dicek": "Dealls, 12 Des 2026",
+      "fresh_grad": true,
+      "sumber": "Dealls",
+      "tipe": "magang",
+      "bidang": [
+        "it"
+      ],
+      "jenis_kerja": [
+        "lainnya"
+      ],
+      "wilayah": [
+        "jabodetabek"
+      ]
+    },
+    {
+      "id": "smart-ta-support-intern",
+      "perusahaan": "Sinar Mas Agribusiness and Food (PT SMART Tbk)",
+      "program": "Talent Acquisition Support Intern",
+      "jalur": [],
+      "kategori": "Agribisnis",
+      "lokasi": "Jakarta Selatan",
+      "untuk": "Mahasiswa tingkat akhir atau fresh graduate semua jurusan",
+      "syarat": [
+        "Mahasiswa tingkat akhir atau fresh graduate semua jurusan",
+        "Teliti dan rapi di administrasi dan dokumentasi",
+        "Mahir Microsoft Office",
+        "Komunikasi dan koordinasi baik",
+        "Bisa mulai Desember 2026 dan komit magang 6 bulan (sampai Juni 2027)"
+      ],
+      "dibuka": null,
+      "deadline": null,
+      "catatan": "Magang berbayar (nominal ga tertulis), on-site. Bantu administrasi rekrutmen, follow up dokumen kandidat, kelola tracker dan database rekrutmen, atur jadwal interview. Tanggal posting dan tenggat ga tertulis. Daftar lewat Dealls.",
+      "link": "https://dealls.com/loker/talent-acquisition-support-intern~pt-smart-tbk",
+      "status": "perlu dicek",
+      "dicek": "Dealls, 12 Des 2026",
+      "fresh_grad": true,
+      "sumber": "Dealls",
+      "tipe": "magang",
+      "bidang": [
+        "semua"
+      ],
+      "jenis_kerja": [
+        "admin"
+      ],
+      "wilayah": [
+        "jabodetabek"
+      ]
+    },
+    {
+      "id": "ruangguru-pengajar-utbk-numerasi-dumai",
+      "perusahaan": "Ruangguru",
+      "program": "Full Time Pengajar UTBK Numerasi Dumai",
+      "jalur": [],
+      "kategori": "Edutech",
+      "lokasi": "Dumai, Riau",
+      "untuk": "Fresh graduate S1 Pendidikan atau bidang terkait",
+      "syarat": [
+        "S1 Pendidikan atau bidang terkait",
+        "Pengalaman ngajar USBN, UTBK, atau persiapan masuk kampus (lamanya ga ditulis)",
+        "Paham prinsip pendidikan, kurikulum, dan manajemen kelas",
+        "Komunikasi dan interpersonal baik",
+        "Mahir Microsoft Office"
+      ],
+      "dibuka": "2026-12-11",
+      "deadline": "2027-02-08",
+      "catatan": "Penuh waktu, on-site. Ngajar kelas langsung, coaching mitra pengajar, konsultasi siswa dan orang tua, Klinik PR. Kalibrr menandai terbuka buat fresh grad. Gaji ga tertulis. Daftar lewat Kalibrr.",
+      "link": "https://www.kalibrr.com/id-ID/c/ruangguru/jobs/276831/full-time-pengajar-utbk-numerasi-dumai",
+      "status": "perlu dicek",
+      "dicek": "Kalibrr, 12 Des 2026",
+      "fresh_grad": true,
+      "sumber": "Kalibrr",
+      "tipe": "penuh waktu",
+      "bidang": [],
+      "jenis_kerja": [
+        "lainnya"
+      ],
+      "wilayah": [
+        "sumatera"
+      ]
+    },
+    {
+      "id": "ruangguru-pengajar-utbk-literasi-bogor",
+      "perusahaan": "Ruangguru",
+      "program": "Full Time Pengajar UTBK Literasi Bogor",
+      "jalur": [],
+      "kategori": "Edutech",
+      "lokasi": "Bogor, Jawa Barat",
+      "untuk": "Fresh graduate S1 Pendidikan atau bidang terkait",
+      "syarat": [
+        "S1 Pendidikan atau bidang terkait",
+        "Pengalaman ngajar USBN, UTBK, atau persiapan masuk kampus (lamanya ga ditulis)",
+        "Paham prinsip pendidikan, kurikulum, dan manajemen kelas",
+        "Komunikasi dan interpersonal baik",
+        "Mahir Microsoft Office"
+      ],
+      "dibuka": null,
+      "deadline": null,
+      "catatan": "Penuh waktu, on-site. Ngajar kelas langsung, coaching mitra pengajar, konsultasi siswa dan orang tua, Klinik PR. Dealls menandai minimal fresh grad. Tanggal posting dan tenggat ga tertulis. Daftar lewat Dealls.",
+      "link": "https://dealls.com/loker/full-time-pengajar-utbk-literasi~ruangguru",
+      "status": "perlu dicek",
+      "dicek": "Dealls, 12 Des 2026",
+      "fresh_grad": true,
+      "sumber": "Dealls",
+      "tipe": "penuh waktu",
+      "bidang": [],
+      "jenis_kerja": [
+        "lainnya"
+      ],
+      "wilayah": [
+        "jabodetabek",
+        "jabar"
+      ]
+    },
+    {
+      "id": "siloam-asisten-apoteker-bekasi",
+      "perusahaan": "Siloam Hospitals Group",
+      "program": "Pharmacist Assistant (Asisten Apoteker)",
+      "jalur": [],
+      "kategori": "Rumah sakit",
+      "lokasi": "Bekasi, Jawa Barat",
+      "untuk": "Lulusan D3 Farmasi, fresh graduate dipersilakan",
+      "syarat": [
+        "D3 Farmasi",
+        "Punya STR aktif",
+        "Pengalaman minimal 1 tahun di bidang yang sama, tapi fresh graduate dipersilakan melamar",
+        "Bertanggung jawab dan komunikasi baik"
+      ],
+      "dibuka": "2026-12-08",
+      "deadline": null,
+      "catatan": "Penuh waktu. Terima resep, racik dan siapin obat, distribusi obat rawat jalan dan rawat inap. Siloam ga pernah minta biaya rekrutmen. Gaji ga tertulis. Daftar lewat LinkedIn.",
+      "link": "https://id.linkedin.com/jobs/view/pharmacist-assistant-at-siloam-hospitals-group-4496886336",
+      "status": "perlu dicek",
+      "dicek": "LinkedIn Jobs, 12 Des 2026",
+      "fresh_grad": true,
+      "sumber": "LinkedIn Jobs",
+      "tipe": "penuh waktu",
+      "bidang": [
+        "kesehatan"
+      ],
+      "jenis_kerja": [
+        "lainnya"
+      ],
+      "wilayah": [
+        "jabodetabek",
+        "jabar"
+      ]
+    },
+    {
+      "id": "pg-phc-operations-pharmacist",
+      "perusahaan": "Procter & Gamble (P&G)",
+      "program": "Personal Health Care (PHC) Operations Pharmacist",
+      "jalur": [],
+      "kategori": "FMCG",
+      "lokasi": "Jakarta Plant (LinkedIn: Karawang Barat, Jawa Barat)",
+      "untuk": "Apoteker dengan pengalaman 1 sampai 3 tahun",
+      "syarat": [
+        "S1 Farmasi (S.Farm.) dari kampus terakreditasi",
+        "Lulus Profesi Apoteker",
+        "Registrasi atau izin praktik yang dibutuhkan",
+        "Pengalaman 1 sampai 3 tahun, diutamakan di manufaktur farmasi, produksi, atau QA",
+        "Bahasa Inggris baik"
+      ],
+      "dibuka": "2026-12-11",
+      "deadline": null,
+      "catatan": "Penuh waktu. Dukung operasi produksi dan pengemasan farmasi sesuai CPOB dan aturan BPOM, jaga dokumen batch, bantu investigasi deviasi dan CAPA, ikut audit dan perbaikan proses. Minimal pengalaman 1 tahun, jadi bukan buat yang baru lulus profesi tanpa pengalaman. Daftar lewat LinkedIn.",
+      "link": "https://id.linkedin.com/jobs/view/personal-health-care-phc-operations-pharmacist-at-procter-gamble-4499150177",
+      "status": "perlu dicek",
+      "dicek": "LinkedIn Jobs, 12 Des 2026",
+      "fresh_grad": false,
+      "sumber": "LinkedIn Jobs",
+      "tipe": "penuh waktu",
+      "bidang": [
+        "kesehatan"
+      ],
+      "jenis_kerja": [
+        "teknik"
+      ],
+      "wilayah": [
+        "jabodetabek",
+        "jabar"
+      ]
+    },
+    {
+      "id": "asuransi-astra-health-provider-analyst",
+      "perusahaan": "Asuransi Astra",
+      "program": "Health Provider Relation & Quality Analyst",
+      "jalur": [],
+      "kategori": "Asuransi",
+      "lokasi": "Jakarta Selatan",
+      "untuk": "S1 Ekonomi, Hukum, Teknik Industri, atau jurusan relevan",
+      "syarat": [
+        "Minimal S1 Ekonomi, Hukum, Teknik Industri, atau jurusan lain yang relevan",
+        "Punya pengalaman kerja di bidang terkait (lamanya ga ditulis)",
+        "Diutamakan pengalaman di rumah sakit, asuransi kesehatan, atau layanan kesehatan lain",
+        "Analisis, negosiasi, dan interpersonal baik"
+      ],
+      "dibuka": "2026-12-08",
+      "deadline": "2027-01-04",
+      "catatan": "Penuh waktu. Kategorisasi RS rekanan, analisis biaya per klaim, negosiasi paket rawat inap, strategi jaringan provider. Kalibrr menandai terbuka buat fresh grad, tapi teks syaratnya minta pengalaman terkait. Cek halaman aslinya. Daftar lewat Kalibrr.",
+      "link": "https://www.kalibrr.com/id-ID/c/asuransi-astra/jobs/275360/health-provider-relation-quality-analyst",
+      "status": "perlu dicek",
+      "dicek": "Kalibrr, 12 Des 2026",
+      "fresh_grad": true,
+      "sumber": "Kalibrr",
+      "tipe": "penuh waktu",
+      "bidang": [
+        "teknik",
+        "bisnis",
+        "hukum"
+      ],
+      "jenis_kerja": [
+        "analis"
       ],
       "wilayah": [
         "jabodetabek"
