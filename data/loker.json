@@ -10753,11 +10753,11 @@
       ],
       "dibuka": "2026-12-08",
       "deadline": "2026-12-30",
-      "catatan": "Penuh waktu. Daftar lewat Kalibrr.",
+      "catatan": "Penuh waktu. Minta pengalaman 1 tahun. Daftar lewat Kalibrr.",
       "link": "https://www.kalibrr.com/id-ID/c/pt-blue-gas-indonesia/jobs/276700/buisness-kitchen-counsultant",
       "status": "perlu dicek",
       "dicek": "Kalibrr, 12 Des 2026",
-      "fresh_grad": true,
+      "fresh_grad": false,
       "sumber": "Kalibrr",
       "tipe": "penuh waktu",
       "bidang": [
@@ -11980,11 +11980,11 @@
       ],
       "dibuka": "2026-12-03",
       "deadline": "2026-12-29",
-      "catatan": "Penuh waktu. Daftar lewat Kalibrr.",
+      "catatan": "Penuh waktu. Minta pengalaman 1 tahun. Daftar lewat Kalibrr.",
       "link": "https://www.kalibrr.com/id-ID/c/pt-panen-artha-nusa/jobs/265944/sales-officer-non-alcohol-product-horeca",
       "status": "perlu dicek",
       "dicek": "Kalibrr, 12 Des 2026",
-      "fresh_grad": true,
+      "fresh_grad": false,
       "sumber": "Kalibrr",
       "tipe": "penuh waktu",
       "bidang": [
@@ -12200,11 +12200,11 @@
       ],
       "dibuka": "2026-12-03",
       "deadline": "2027-01-31",
-      "catatan": "Penuh waktu. Daftar lewat Kalibrr.",
+      "catatan": "Penuh waktu. Minta pengalaman 1 tahun. Daftar lewat Kalibrr.",
       "link": "https://www.kalibrr.com/id-ID/c/pt-cosmax-indonesia/jobs/276484/management-planning-staff",
       "status": "perlu dicek",
       "dicek": "Kalibrr, 12 Des 2026",
-      "fresh_grad": true,
+      "fresh_grad": false,
       "sumber": "Kalibrr",
       "tipe": "penuh waktu",
       "bidang": [
@@ -12708,7 +12708,7 @@
       ],
       "dibuka": "2026-10-16",
       "deadline": "2027-01-17",
-      "catatan": "Paruh waktu atau freelance. Dibuka di 14 lokasi. Cari kota kamu di halaman perusahaan, tenggat tiap kota bisa beda. Daftar lewat Kalibrr.",
+      "catatan": "Paruh waktu atau freelance. Minta pengalaman 1 tahun. Dibuka di 14 lokasi. Cari kota kamu di halaman perusahaan, tenggat tiap kota bisa beda. Daftar lewat Kalibrr.",
       "link": "https://www.kalibrr.com/id-ID/c/ruangguru/jobs",
       "status": "perlu dicek",
       "dicek": "Kalibrr, 12 Des 2026",
@@ -13338,40 +13338,6 @@
         "teknik"
       ],
       "wilayah": []
-    },
-    {
-      "id": "pt-peruri-digital-security-pds-database-developer-project-ba",
-      "perusahaan": "PT Peruri Digital Security (PDS)",
-      "program": "Database Developer Project Base Jakarta Karawang",
-      "jalur": [],
-      "kategori": "Teknologi",
-      "lokasi": "South Jakarta",
-      "untuk": "Bachelor's degree (S1) in Computer Science, Information Technology, or a related field",
-      "syarat": [
-        "Bachelor's degree (S1) in Computer Science, Information Technology, or a related field.",
-        "Minimum of 5 year of work experience as a Database Engineer or in a related role.",
-        "Hands-on experience in designing, implementing, and managing scalable and highly available (HA) database systems.",
-        "Strong knowledge of relational database management systems (RDBMS), such as Oracle, Microsoft SQL Server, MySQL, PostgreSQL, and DB2, as well as NoSQL databases such as MongoDB.",
-        "Strong knowledge of in-memory databases, particularly Redis."
-      ],
-      "dibuka": "2026-11-30",
-      "deadline": "2026-12-21",
-      "catatan": "Penuh waktu. Daftar lewat Kalibrr.",
-      "link": "https://www.kalibrr.com/id-ID/c/pt-peruri-digital-security-pds/jobs/275374/database-developer-project-base-jakarta-karawang",
-      "status": "perlu dicek",
-      "dicek": "Kalibrr, 12 Des 2026",
-      "fresh_grad": true,
-      "sumber": "Kalibrr",
-      "tipe": "penuh waktu",
-      "bidang": [
-        "it"
-      ],
-      "jenis_kerja": [
-        "teknik"
-      ],
-      "wilayah": [
-        "jabodetabek"
-      ]
     },
     {
       "id": "pt-peruri-digital-security-pds-full-stack-developer-project",
@@ -14899,11 +14865,11 @@
       ],
       "dibuka": "2026-11-25",
       "deadline": "2027-01-30",
-      "catatan": "Kontrak. Daftar lewat Kalibrr.",
+      "catatan": "Kontrak. Minta pengalaman 1 tahun. Daftar lewat Kalibrr.",
       "link": "https://www.kalibrr.com/id-ID/c/kompas-gramedia/jobs/276216/accounting-tax-officer-tribun-manado-2",
       "status": "perlu dicek",
       "dicek": "Kalibrr, 12 Des 2026",
-      "fresh_grad": true,
+      "fresh_grad": false,
       "sumber": "Kalibrr",
       "tipe": "kontrak",
       "bidang": [],
@@ -14967,11 +14933,11 @@
       ],
       "dibuka": "2026-11-25",
       "deadline": "2027-01-23",
-      "catatan": "Penuh waktu. Daftar lewat Kalibrr.",
+      "catatan": "Penuh waktu. Minta pengalaman 1 tahun. Daftar lewat Kalibrr.",
       "link": "https://www.kalibrr.com/id-ID/c/cititrans/jobs/276211/customer-service-representative-csr",
       "status": "perlu dicek",
       "dicek": "Kalibrr, 12 Des 2026",
-      "fresh_grad": true,
+      "fresh_grad": false,
       "sumber": "Kalibrr",
       "tipe": "penuh waktu",
       "bidang": [],
@@ -15634,11 +15600,11 @@
       ],
       "dibuka": "2026-11-20",
       "deadline": "2027-01-18",
-      "catatan": "Penuh waktu. Daftar lewat Kalibrr.",
+      "catatan": "Penuh waktu. Minta pengalaman 1 tahun. Daftar lewat Kalibrr.",
       "link": "https://www.kalibrr.com/id-ID/c/accordinnovations/jobs/276058/business-development-specialist",
       "status": "perlu dicek",
       "dicek": "Kalibrr, 12 Des 2026",
-      "fresh_grad": true,
+      "fresh_grad": false,
       "sumber": "Kalibrr",
       "tipe": "penuh waktu",
       "bidang": [
@@ -15702,11 +15668,11 @@
       ],
       "dibuka": "2026-11-20",
       "deadline": "2027-01-18",
-      "catatan": "Paruh waktu atau freelance. Daftar lewat Kalibrr.",
+      "catatan": "Paruh waktu atau freelance. Minta pengalaman 1 tahun. Daftar lewat Kalibrr.",
       "link": "https://www.kalibrr.com/id-ID/c/ruangguru/jobs/276042/sales-trainee-academy-ruangguru-star-rgfb",
       "status": "perlu dicek",
       "dicek": "Kalibrr, 12 Des 2026",
-      "fresh_grad": true,
+      "fresh_grad": false,
       "sumber": "Kalibrr",
       "tipe": "paruh waktu",
       "bidang": [
@@ -16700,44 +16666,6 @@
       "wilayah": []
     },
     {
-      "id": "kompas-gramedia-research-intelligence-analyst-kg-media",
-      "perusahaan": "Kompas Gramedia",
-      "program": "Research & Intelligence Analyst KG Media",
-      "jalur": [],
-      "kategori": "Konsultan",
-      "lokasi": "Central Jakarta",
-      "untuk": "Pendidikan S1 Manajemen/Social Science/Komunikasi/FMIPA/Teknik",
-      "syarat": [
-        "Memiliki pengalaman kerja selama 2-3 tahun sebagai Data Analyst, Market Intelligence maupun di bidang yang sama.",
-        "Pendidikan S1 Manajemen/Social Science/Komunikasi/FMIPA/Teknik.",
-        "Memahami tren industri media dan pengembangan bisnis.",
-        "Memiliki kemampuan analytical thinking dan problem-solving.",
-        "Memahami dan berpengalaman desk research dan teknik pengumpulan data sekunder."
-      ],
-      "dibuka": "2026-11-16",
-      "deadline": "2026-12-30",
-      "catatan": "Penuh waktu. Daftar lewat Kalibrr.",
-      "link": "https://www.kalibrr.com/id-ID/c/kompas-gramedia/jobs/275135/research-intelligence-analyst-kg-media",
-      "status": "perlu dicek",
-      "dicek": "Kalibrr, 12 Des 2026",
-      "fresh_grad": true,
-      "sumber": "Kalibrr",
-      "tipe": "penuh waktu",
-      "bidang": [
-        "teknik",
-        "sains",
-        "bisnis",
-        "komunikasi"
-      ],
-      "jenis_kerja": [
-        "analis",
-        "riset"
-      ],
-      "wilayah": [
-        "jabodetabek"
-      ]
-    },
-    {
       "id": "kompas-gramedia-store-superintendent-gramedia",
       "perusahaan": "Kompas Gramedia",
       "program": "Store Superintendent Gramedia",
@@ -16930,11 +16858,11 @@
       ],
       "dibuka": "2026-11-13",
       "deadline": "2027-01-11",
-      "catatan": "Penuh waktu. Ditandai terbuka buat fresh graduate di Kalibrr. Daftar lewat Kalibrr.",
+      "catatan": "Penuh waktu. Ditandai terbuka buat fresh graduate di Kalibrr. Minta pengalaman 1 tahun. Daftar lewat Kalibrr.",
       "link": "https://www.kalibrr.com/id-ID/c/jumpstart-indonesia/jobs/275684/business-development-consultant-b2b",
       "status": "perlu dicek",
       "dicek": "Kalibrr, 12 Des 2026",
-      "fresh_grad": true,
+      "fresh_grad": false,
       "sumber": "Kalibrr",
       "tipe": "penuh waktu",
       "bidang": [
@@ -18493,38 +18421,6 @@
       ]
     },
     {
-      "id": "rept-battero-staf-administrasi-purchasing",
-      "perusahaan": "REPT BATTERO",
-      "program": "Staf Administrasi Purchasing",
-      "jalur": [],
-      "kategori": "Keuangan",
-      "lokasi": "South Jakarta",
-      "untuk": "Pendidikan minimal S1 atau sederajat, dengan pengalaman minimal 3 tahun sebagai staf administrasi atau asisten",
-      "syarat": [
-        "Pendidikan minimal S1 atau sederajat, dengan pengalaman minimal 3 tahun sebagai staf administrasi atau asisten.",
-        "Pengalaman di bidang pengadaan menjadi nilai tambah.",
-        "Fasih berbahasa Mandarin dan/atau Inggris, dengan kemampuan berbahasa Mandarin yang baik."
-      ],
-      "dibuka": "2026-10-26",
-      "deadline": "2027-10-26",
-      "catatan": "Penuh waktu. Pengalaman 3 tahun disebut, tapi cuma diutamakan. Daftar lewat Kalibrr.",
-      "link": "https://www.kalibrr.com/id-ID/c/rept-battero/jobs/274834/staf-administrasi-purchasing",
-      "status": "perlu dicek",
-      "dicek": "Kalibrr, 12 Des 2026",
-      "fresh_grad": false,
-      "sumber": "Kalibrr",
-      "tipe": "penuh waktu",
-      "bidang": [
-        "bisnis"
-      ],
-      "jenis_kerja": [
-        "admin"
-      ],
-      "wilayah": [
-        "jabodetabek"
-      ]
-    },
-    {
       "id": "pt-pasifik-cipta-mandiri-system-infrastructure-administrator",
       "perusahaan": "PT Pasifik Cipta Mandiri",
       "program": "System & Infrastructure Administrator",
@@ -18810,11 +18706,11 @@
       ],
       "dibuka": "2026-10-19",
       "deadline": "2026-12-30",
-      "catatan": "Kontrak. Daftar lewat Kalibrr.",
+      "catatan": "Kontrak. Minta pengalaman 1 tahun. Daftar lewat Kalibrr.",
       "link": "https://www.kalibrr.com/id-ID/c/pt-git-gow-ayo/jobs/274407/business-development-jakarta-4",
       "status": "perlu dicek",
       "dicek": "Kalibrr, 12 Des 2026",
-      "fresh_grad": true,
+      "fresh_grad": false,
       "sumber": "Kalibrr",
       "tipe": "kontrak",
       "bidang": [
@@ -20173,11 +20069,11 @@
       ],
       "dibuka": "2026-09-09",
       "deadline": "2026-12-29",
-      "catatan": "Penuh waktu. Daftar lewat Kalibrr.",
+      "catatan": "Penuh waktu. Minta pengalaman 1 tahun. Daftar lewat Kalibrr.",
       "link": "https://www.kalibrr.com/id-ID/c/pt-stars-global-resources-indonesia/jobs/272249/officer-catalouger-demand-formulator",
       "status": "perlu dicek",
       "dicek": "Kalibrr, 12 Des 2026",
-      "fresh_grad": true,
+      "fresh_grad": false,
       "sumber": "Kalibrr",
       "tipe": "penuh waktu",
       "bidang": [
@@ -20608,11 +20504,11 @@
       ],
       "dibuka": "2026-06-30",
       "deadline": "2026-12-30",
-      "catatan": "Penuh waktu. Ditandai terbuka buat fresh graduate di Kalibrr. Daftar lewat Kalibrr.",
+      "catatan": "Penuh waktu. Ditandai terbuka buat fresh graduate di Kalibrr. Minta pengalaman 1 tahun. Daftar lewat Kalibrr.",
       "link": "https://www.kalibrr.com/id-ID/c/kompas-gramedia/jobs/269230/content-creator-kontan",
       "status": "perlu dicek",
       "dicek": "Kalibrr, 12 Des 2026",
-      "fresh_grad": true,
+      "fresh_grad": false,
       "sumber": "Kalibrr",
       "tipe": "penuh waktu",
       "bidang": [
@@ -20922,39 +20818,6 @@
       "tipe": "penuh waktu",
       "bidang": [],
       "jenis_kerja": [
-        "teknik"
-      ],
-      "wilayah": [
-        "jabodetabek"
-      ]
-    },
-    {
-      "id": "astro-technologies-indonesia-safety-health-environment-assoc",
-      "perusahaan": "Astro Technologies Indonesia",
-      "program": "Safety, Health, & Environment (SHE) Associate",
-      "jalur": [],
-      "kategori": "Safety and Security",
-      "lokasi": "West Jakarta",
-      "untuk": "Pendidikan minimal D3, D4/S1 di bidang K3 atau bidang terkait",
-      "syarat": [
-        "Pendidikan minimal D3, D4/S1 di bidang K3 atau bidang terkait.",
-        "Memiliki pengalaman minimal 2 tahun di bidang SHE (diutamakan dari industri pergudangan atau logistik).",
-        "Memiliki sertifikasi AK3 Umum Kemenaker.",
-        "Memahami pengetahuan dasar terkait regulasi K3 dan lingkungan (UU Ketenagakerjaan, Permenaker, Peraturan Pemerintah, ISO, OHSAS, dll).",
-        "Mampu membuat laporan SHE secara sistematis dan rapi."
-      ],
-      "dibuka": "2026-03-12",
-      "deadline": "2026-12-30",
-      "catatan": "Kontrak. Pengalaman 2 tahun disebut, tapi cuma diutamakan. Daftar lewat Kalibrr.",
-      "link": "https://www.kalibrr.com/id-ID/c/astro-technologies-indonesia/jobs/261237/safety-health-environment-she-associate",
-      "status": "perlu dicek",
-      "dicek": "Kalibrr, 12 Des 2026",
-      "fresh_grad": false,
-      "sumber": "Kalibrr",
-      "tipe": "kontrak",
-      "bidang": [],
-      "jenis_kerja": [
-        "analis",
         "teknik"
       ],
       "wilayah": [
@@ -21833,11 +21696,11 @@
       ],
       "dibuka": "2026-12-09",
       "deadline": null,
-      "catatan": "Kontrak. Dealls ga nyantumin tanggal tutup. Daftar lewat Dealls.",
+      "catatan": "Kontrak. Minta pengalaman 1 tahun. Dealls ga nyantumin tanggal tutup. Daftar lewat Dealls.",
       "link": "https://dealls.com/loker/product-development-26~pt-akasha-wira-international-tbk",
       "status": "perlu dicek",
       "dicek": "Dealls, 12 Des 2026",
-      "fresh_grad": true,
+      "fresh_grad": false,
       "sumber": "Dealls",
       "tipe": "kontrak",
       "bidang": [
@@ -21902,11 +21765,11 @@
       ],
       "dibuka": "2026-12-09",
       "deadline": null,
-      "catatan": "Penuh waktu. Dealls ga nyantumin tanggal tutup. Daftar lewat Dealls.",
+      "catatan": "Penuh waktu. Minta pengalaman 1 tahun. Dealls ga nyantumin tanggal tutup. Daftar lewat Dealls.",
       "link": "https://dealls.com/loker/administrator-3~demaster-indonesiacom",
       "status": "perlu dicek",
       "dicek": "Dealls, 12 Des 2026",
-      "fresh_grad": true,
+      "fresh_grad": false,
       "sumber": "Dealls",
       "tipe": "penuh waktu",
       "bidang": [
@@ -22103,11 +21966,11 @@
       ],
       "dibuka": "2026-12-08",
       "deadline": null,
-      "catatan": "Penuh waktu. Dealls ga nyantumin tanggal tutup. Daftar lewat Dealls.",
+      "catatan": "Penuh waktu. Minta pengalaman 1 tahun. Dealls ga nyantumin tanggal tutup. Daftar lewat Dealls.",
       "link": "https://dealls.com/loker/procurement-6~pt-bank-digital-bca-bca",
       "status": "perlu dicek",
       "dicek": "Dealls, 12 Des 2026",
-      "fresh_grad": true,
+      "fresh_grad": false,
       "sumber": "Dealls",
       "tipe": "penuh waktu",
       "bidang": [],
@@ -22247,41 +22110,6 @@
       "jenis_kerja": [
         "teknik",
         "sales"
-      ],
-      "wilayah": [
-        "jabodetabek"
-      ]
-    },
-    {
-      "id": "y-ventures-group-ltd-settlement-reconciliation-analyst",
-      "perusahaan": "Y Ventures Group Ltd.",
-      "program": "Settlement & Reconciliation Analyst",
-      "jalur": [],
-      "kategori": "Lainnya",
-      "lokasi": "Jakarta",
-      "untuk": "Education: Bachelor's degree in Accounting, Finance, Financial Management or related field",
-      "syarat": [
-        "Education: Bachelor's degree in Accounting, Finance, Financial Management or related field.",
-        "Experience: 2-5 years of relevant experience",
-        "Experience handling high-volume financial transactions and performing account or bank reconciliations.",
-        "Experience in investigating financial discrepancies, tracking outstanding payments, and preparing reconciliation reports.",
-        "Experience working with marketplace settlements, publisher payments, accounts payable/receivable, or multi-entity financial transactions is preferred."
-      ],
-      "dibuka": "2026-12-07",
-      "deadline": null,
-      "catatan": "Penuh waktu. Dealls ga nyantumin tanggal tutup. Daftar lewat Dealls.",
-      "link": "https://dealls.com/loker/settlement-and-reconciliation-analyst~y-ventures-group-ltd",
-      "status": "perlu dicek",
-      "dicek": "Dealls, 12 Des 2026",
-      "fresh_grad": true,
-      "sumber": "Dealls",
-      "tipe": "penuh waktu",
-      "bidang": [
-        "bisnis",
-        "akuntansi"
-      ],
-      "jenis_kerja": [
-        "analis"
       ],
       "wilayah": [
         "jabodetabek"
@@ -23158,11 +22986,11 @@
       ],
       "dibuka": "2026-12-02",
       "deadline": null,
-      "catatan": "Penuh waktu. Dealls ga nyantumin tanggal tutup. Daftar lewat Dealls.",
+      "catatan": "Penuh waktu. Minta pengalaman 1 tahun. Dealls ga nyantumin tanggal tutup. Daftar lewat Dealls.",
       "link": "https://dealls.com/loker/graphic-design-8~pt-ultra-sakti-1",
       "status": "perlu dicek",
       "dicek": "Dealls, 12 Des 2026",
-      "fresh_grad": true,
+      "fresh_grad": false,
       "sumber": "Dealls",
       "tipe": "penuh waktu",
       "bidang": [
@@ -23766,11 +23594,11 @@
       ],
       "dibuka": "2026-11-30",
       "deadline": null,
-      "catatan": "Penuh waktu. Dealls ga nyantumin tanggal tutup. Daftar lewat Dealls.",
+      "catatan": "Penuh waktu. Minta pengalaman 1 tahun. Dealls ga nyantumin tanggal tutup. Daftar lewat Dealls.",
       "link": "https://dealls.com/loker/external-relation-staff-binus-medan~binus-group",
       "status": "perlu dicek",
       "dicek": "Dealls, 12 Des 2026",
-      "fresh_grad": true,
+      "fresh_grad": false,
       "sumber": "Dealls",
       "tipe": "penuh waktu",
       "bidang": [],
@@ -24117,41 +23945,6 @@
       ]
     },
     {
-      "id": "pt-kalventis-sinergi-farma-it-internship",
-      "perusahaan": "PT Kalventis Sinergi Farma",
-      "program": "IT Internship - Jakarta",
-      "jalur": [],
-      "kategori": "Lainnya",
-      "lokasi": "Jakarta",
-      "untuk": "Active undergraduate student pursuing a Bachelor's degree in Information Technology, Information Systems, Computer Science, Industrial Engineering, or a related field",
-      "syarat": [
-        "Active undergraduate student pursuing a Bachelor's degree in Information Technology, Information Systems, Computer Science, Industrial Engineering, or a related field.",
-        "Currently in a minimum of 5th semester (or equivalent).",
-        "Basic understanding of computer hardware, software troubleshooting, and networking concepts.",
-        "Familiar with Microsoft 365 applications, especially Excel, PowerPoint, and Teams.",
-        "Strong analytical thinking and problem-solving skills."
-      ],
-      "dibuka": "2026-11-26",
-      "deadline": null,
-      "catatan": "Magang. Dealls ga nyantumin tanggal tutup. Daftar lewat Dealls.",
-      "link": "https://dealls.com/loker/it-internship-jakarta~pt-kalventis-sinergi-farma",
-      "status": "perlu dicek",
-      "dicek": "Dealls, 12 Des 2026",
-      "fresh_grad": true,
-      "sumber": "Dealls",
-      "tipe": "magang",
-      "bidang": [
-        "teknik",
-        "it"
-      ],
-      "jenis_kerja": [
-        "teknik"
-      ],
-      "wilayah": [
-        "jabodetabek"
-      ]
-    },
-    {
       "id": "mile-network-bid-contract-management",
       "perusahaan": "Mile Network",
       "program": "Bid & contract Management",
@@ -24182,40 +23975,6 @@
       ],
       "jenis_kerja": [
         "lainnya"
-      ],
-      "wilayah": [
-        "jabodetabek"
-      ]
-    },
-    {
-      "id": "pt-metrodata-electronics-tbk-business-analyst-de6039",
-      "perusahaan": "PT Metrodata Electronics Tbk",
-      "program": "Business Analyst",
-      "jalur": [],
-      "kategori": "Lainnya",
-      "lokasi": "Jakarta",
-      "untuk": "Bachelor's Degree,Computer Science/Information Technology",
-      "syarat": [
-        "PT Metrodata Electronics, Tbk (Digital Solution Provider & Technology Innovator) would like to invite you to be part of the company to develop yourself and your skills.",
-        "If you are",
-        "Bachelor's Degree,Computer Science/Information Technology.",
-        "At least 3-5(s) of working experience as Business System Analyst/Software Implementation Officer/Product Specialist in Enterprise environment (EPC/O&M areas is a bonus point).",
-        "Good Communication, Analysis Skill, System Integration, and Good Knowledge in Business Process."
-      ],
-      "dibuka": "2026-11-25",
-      "deadline": null,
-      "catatan": "Penuh waktu. Dealls ga nyantumin tanggal tutup. Daftar lewat Dealls.",
-      "link": "https://dealls.com/loker/business-analyst-78~pt-metrodata-electronics-tbk",
-      "status": "perlu dicek",
-      "dicek": "Dealls, 12 Des 2026",
-      "fresh_grad": true,
-      "sumber": "Dealls",
-      "tipe": "penuh waktu",
-      "bidang": [
-        "it"
-      ],
-      "jenis_kerja": [
-        "analis"
       ],
       "wilayah": [
         "jabodetabek"
@@ -24453,41 +24212,6 @@
       "bidang": [],
       "jenis_kerja": [
         "sales"
-      ],
-      "wilayah": [
-        "jabodetabek"
-      ]
-    },
-    {
-      "id": "asetku-group-hiring",
-      "perusahaan": "AsetKu",
-      "program": "Group Hiring - BD Officer (Placement in Manila)",
-      "jalur": [],
-      "kategori": "Lainnya",
-      "lokasi": "Jakarta",
-      "untuk": "Bachelor's degree in Business Management, Finance, Banking, or other relevant fields",
-      "syarat": [
-        "Bachelor's degree in Business Management, Finance, Banking, or other relevant fields.",
-        "Minimum of 3 years of relevant experience in business development, relationship management, banking, or a related field.",
-        "Proficient in Mandarin and English, both spoken and written, to communicate effectively with clients and internal stakeholders.",
-        "Experience in acquiring new clients, managing business relationships, and developing strategic partnerships.",
-        "Good understanding of banking products, digital banking services, and financial solutions."
-      ],
-      "dibuka": "2026-11-23",
-      "deadline": null,
-      "catatan": "Penuh waktu. Dealls ga nyantumin tanggal tutup. Daftar lewat Dealls.",
-      "link": "https://dealls.com/loker/group-hiring-bd-officer-placement~asetku",
-      "status": "perlu dicek",
-      "dicek": "Dealls, 12 Des 2026",
-      "fresh_grad": true,
-      "sumber": "Dealls",
-      "tipe": "penuh waktu",
-      "bidang": [
-        "bisnis",
-        "akuntansi"
-      ],
-      "jenis_kerja": [
-        "admin"
       ],
       "wilayah": [
         "jabodetabek"
@@ -24750,11 +24474,11 @@
       ],
       "dibuka": "2026-11-20",
       "deadline": null,
-      "catatan": "Penuh waktu. Dealls ga nyantumin tanggal tutup. Daftar lewat Dealls.",
+      "catatan": "Penuh waktu. Minta pengalaman 1 tahun. Dealls ga nyantumin tanggal tutup. Daftar lewat Dealls.",
       "link": "https://dealls.com/loker/strategy-and-growth-marketing-associate-1~bpconsultinggroup",
       "status": "perlu dicek",
       "dicek": "Dealls, 12 Des 2026",
-      "fresh_grad": true,
+      "fresh_grad": false,
       "sumber": "Dealls",
       "tipe": "penuh waktu",
       "bidang": [
@@ -24790,11 +24514,11 @@
       ],
       "dibuka": "2026-11-20",
       "deadline": null,
-      "catatan": "Kontrak. Dealls ga nyantumin tanggal tutup. Daftar lewat Dealls.",
+      "catatan": "Kontrak. Minta pengalaman 1 tahun. Dealls ga nyantumin tanggal tutup. Daftar lewat Dealls.",
       "link": "https://dealls.com/loker/sales-trainee-academy-ruangguru-star~ruangguru",
       "status": "perlu dicek",
       "dicek": "Dealls, 12 Des 2026",
-      "fresh_grad": true,
+      "fresh_grad": false,
       "sumber": "Dealls",
       "tipe": "kontrak",
       "bidang": [
@@ -25059,11 +24783,11 @@
       ],
       "dibuka": "2026-11-19",
       "deadline": null,
-      "catatan": "Magang. Dealls ga nyantumin tanggal tutup. Daftar lewat Dealls.",
+      "catatan": "Magang. Minta pengalaman 1 tahun. Dealls ga nyantumin tanggal tutup. Daftar lewat Dealls.",
       "link": "https://dealls.com/loker/qa-engineer-internship-for-maternity~pt-artra-intra-teknologi",
       "status": "perlu dicek",
       "dicek": "Dealls, 12 Des 2026",
-      "fresh_grad": true,
+      "fresh_grad": false,
       "sumber": "Dealls",
       "tipe": "magang",
       "bidang": [
@@ -25093,11 +24817,11 @@
       ],
       "dibuka": "2026-11-19",
       "deadline": null,
-      "catatan": "Penuh waktu. Dealls ga nyantumin tanggal tutup. Daftar lewat Dealls.",
+      "catatan": "Penuh waktu. Minta pengalaman 1 tahun. Dealls ga nyantumin tanggal tutup. Daftar lewat Dealls.",
       "link": "https://dealls.com/loker/social-media-specialist-194~pt-fipper-lifestyle-indonesia",
       "status": "perlu dicek",
       "dicek": "Dealls, 12 Des 2026",
-      "fresh_grad": true,
+      "fresh_grad": false,
       "sumber": "Dealls",
       "tipe": "penuh waktu",
       "bidang": [
@@ -25371,11 +25095,11 @@
       ],
       "dibuka": "2026-11-17",
       "deadline": null,
-      "catatan": "Penuh waktu. Dealls ga nyantumin tanggal tutup. Daftar lewat Dealls.",
+      "catatan": "Penuh waktu. Minta pengalaman 1 tahun. Dealls ga nyantumin tanggal tutup. Daftar lewat Dealls.",
       "link": "https://dealls.com/loker/content-planner-2~glowfxbeauty",
       "status": "perlu dicek",
       "dicek": "Dealls, 12 Des 2026",
-      "fresh_grad": true,
+      "fresh_grad": false,
       "sumber": "Dealls",
       "tipe": "penuh waktu",
       "bidang": [
