@@ -9033,6 +9033,101 @@
       "wilayah": [
         "jabodetabek"
       ]
+    },
+    {
+      "id": "freeport-fgp-2026",
+      "perusahaan": "PT Freeport Indonesia",
+      "program": "Fresh Graduate Program (FGP) 2026",
+      "jalur": [
+        "Akuntansi",
+        "Fisika",
+        "Geodesi & Geomatika",
+        "Geologi",
+        "Ilmu Komputer",
+        "K3",
+        "Kesehatan Masyarakat",
+        "Kimia",
+        "Manajemen",
+        "Psikologi",
+        "Statistik",
+        "Teknik Dirgantara",
+        "Teknik Elektro",
+        "Teknik Fisika",
+        "Teknik Industri",
+        "Teknik Informatika",
+        "Teknik Kimia",
+        "Teknik Komputer",
+        "Teknik Mesin",
+        "Teknik Metalurgi",
+        "Teknik Pertambangan",
+        "Teknik Sipil"
+      ],
+      "kategori": "Pertambangan",
+      "lokasi": "Tembagapura, Papua Tengah",
+      "untuk": "Lulusan S1/D4/S2 dari 22 jurusan yang dibuka (satu lowongan per jurusan)",
+      "syarat": [
+        "WNI, putra/putri Papua diutamakan",
+        "S1, D4, atau S2, IPK minimal 2,80",
+        "Lulus paling lama 2 tahun",
+        "Pengalaman kerja 0-2 tahun",
+        "Siap ditempatkan di area operasi Papua"
+      ],
+      "dibuka": null,
+      "deadline": "2026-12-16",
+      "catatan": "Tiap jurusan punya lowongan sendiri di portal (Teknik Mesin 14 posisi, Teknik Elektro 5, Pertambangan 3, Sipil 2, sisanya 1). Pilih lowongan sesuai jurusan. Penempatan di tambang Tembagapura. Gratis, hati-hati penipuan atas nama Freeport.",
+      "link": "https://ptfi.co.id/id/karir?kat=2&title=&loc=&dep=",
+      "status": "terverifikasi",
+      "dicek": "Halaman resmi ptfi.co.id dan careers-page.com/freeportindonesia, 12 Des 2026",
+      "fresh_grad": true,
+      "sumber": "Situs resmi PTFI",
+      "tipe": "penuh waktu",
+      "bidang": [
+        "teknik",
+        "sains",
+        "it",
+        "data",
+        "akuntansi",
+        "bisnis",
+        "kesehatan",
+        "sosial"
+      ],
+      "jenis_kerja": [
+        "mt"
+      ],
+      "wilayah": []
+    },
+    {
+      "id": "freeport-env-scientist-abiotic",
+      "perusahaan": "PT Freeport Indonesia",
+      "program": "Environmental Scientist, Data Compilation Abiotic",
+      "jalur": [],
+      "kategori": "Pertambangan",
+      "lokasi": "Tembagapura, Papua Tengah",
+      "untuk": "S1 Ilmu/Teknik Lingkungan, Kimia, Biologi, Statistik, Sistem Informasi, atau jurusan relevan lain",
+      "syarat": [
+        "S1 Ilmu Lingkungan, Teknik Lingkungan, Kimia, Biologi, Statistik, Sistem Informasi, atau jurusan relevan lain",
+        "Diutamakan magang atau pengalaman sampai 2 tahun di pemantauan lingkungan, data laboratorium, administrasi database, kontrol dokumen, atau laporan teknis",
+        "Nilai tambah: paham data pemantauan lingkungan (kualitas air, hidrologi, air limbah, parameter abiotik lain)"
+      ],
+      "dibuka": null,
+      "deadline": "2026-12-16",
+      "catatan": "Kompilasi dan analisis data lingkungan, fokus Acid Rock Drainage (ARD). Bikin peta, grafik, dan laporan berkala, plus QC data. Kategori Berpengalaman di portal, tapi syarat pengalamannya cuma diutamakan, jadi fresh grad masih bisa coba.",
+      "link": "https://www.careers-page.com/freeportindonesia/job/Y678978V",
+      "status": "terverifikasi",
+      "dicek": "careers-page.com/freeportindonesia (portal resmi PTFI), 12 Des 2026",
+      "fresh_grad": true,
+      "sumber": "Situs resmi PTFI",
+      "tipe": "penuh waktu",
+      "bidang": [
+        "sains",
+        "data",
+        "teknik"
+      ],
+      "jenis_kerja": [
+        "analis",
+        "riset"
+      ],
+      "wilayah": []
     }
   ]
 }
