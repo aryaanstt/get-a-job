@@ -25956,6 +25956,672 @@
       "wilayah": [
         "jateng"
       ]
+    },
+    {
+      "id": "gositus-fullstack-software-developer",
+      "perusahaan": "Gositus",
+      "program": "Fullstack Software Developer",
+      "jalur": [],
+      "kategori": "Teknologi",
+      "lokasi": "Jakarta Utara",
+      "untuk": "Lulusan baru, menurut tanda fresh graduate di Kalibrr",
+      "syarat": [
+        "Portfolio of successfully delivered projects",
+        "Strong HTML/CSS & JavaScript; experience with React, Vue.js, or Tailwind",
+        "Backend experience in Python, PHP, Node.js, or Go",
+        "Familiar with PostgreSQL & Git",
+        "Communicates tech clearly to non-technical stakeholders; detail-oriented problem-solver"
+      ],
+      "dibuka": "2026-12-12",
+      "deadline": "2026-12-30",
+      "catatan": "Penuh waktu. Ditandai terbuka buat fresh graduate di Kalibrr. Daftar lewat Kalibrr.",
+      "link": "https://www.kalibrr.com/id-ID/c/pt-go-online-solusi/jobs/270690/fullstack-software-developer",
+      "status": "perlu dicek",
+      "dicek": "Kalibrr, 12 Des 2026",
+      "fresh_grad": true,
+      "sumber": "Kalibrr",
+      "tipe": "penuh waktu",
+      "bidang": [
+        "it"
+      ],
+      "jenis_kerja": [
+        "teknik"
+      ],
+      "wilayah": [
+        "jabodetabek"
+      ]
+    },
+    {
+      "id": "prudential-apprenticeship-talent-acquisition",
+      "perusahaan": "PT Prudential Life Assurance",
+      "program": "Apprenticeship - Talent Acquisition (Intern)",
+      "jalur": [],
+      "kategori": "Lainnya",
+      "lokasi": "Setiabudi, Jakarta Selatan (hybrid)",
+      "untuk": "Fresh graduate atau mahasiswa tahun terakhir semua jurusan (Teknik Industri/Psikologi diutamakan)",
+      "syarat": [
+        "Fresh Graduate/Last Year Student, in any major (Industrial Engineering or Psychology preferable)",
+        "Preferably has experience in creating social media content",
+        "Good problem solving & communication skills",
+        "Computer literate: Microsoft Office",
+        "Committed to join for 6 months internship"
+      ],
+      "dibuka": null,
+      "deadline": null,
+      "catatan": "Magang 6 bulan, hybrid (WFO 3x, WFH 2x). Rekrutmen end to end dan administrasi TA. Uang saku ga tertulis. Daftar lewat JobStreet.",
+      "link": "https://id.jobstreet.com/id/job/96295680",
+      "status": "perlu dicek",
+      "dicek": "JobStreet, 12 Des 2026",
+      "fresh_grad": true,
+      "sumber": "JobStreet",
+      "tipe": "magang",
+      "bidang": [
+        "semua"
+      ],
+      "jenis_kerja": [
+        "admin"
+      ],
+      "wilayah": [
+        "jabodetabek"
+      ]
+    },
+    {
+      "id": "supermal-karawaci-content-creator-intern",
+      "perusahaan": "PT Supermal Karawaci",
+      "program": "Content Creator & Media Social Internship",
+      "jalur": [],
+      "kategori": "Lainnya",
+      "lokasi": "Karawaci, Banten",
+      "untuk": "Mahasiswa atau lulusan baru Marketing/Komunikasi/Media atau sejenis",
+      "syarat": [
+        "Currently enrolled in or recently graduated from a relevant degree programme such as Marketing, Communications, Media Studies or similar field",
+        "Experience with content creation tools such as Canva, Adobe Creative Suite, CapCut or similar software",
+        "Basic photography and video editing skills, or willingness to learn quickly",
+        "Strong written and verbal communication skills in Bahasa Indonesia and English"
+      ],
+      "dibuka": null,
+      "deadline": null,
+      "catatan": "Magang. Bikin konten IG/TikTok, kalender konten, foto dan video. Uang saku ga tertulis. Daftar lewat JobStreet.",
+      "link": "https://id.jobstreet.com/id/job/96382386",
+      "status": "perlu dicek",
+      "dicek": "JobStreet, 12 Des 2026",
+      "fresh_grad": true,
+      "sumber": "JobStreet",
+      "tipe": "magang",
+      "bidang": [
+        "komunikasi",
+        "bisnis"
+      ],
+      "jenis_kerja": [
+        "sales"
+      ],
+      "wilayah": [
+        "jabodetabek"
+      ]
+    },
+    {
+      "id": "multifortuna-content-creator-intern",
+      "perusahaan": "PT Multifortuna Sinardelta",
+      "program": "Content Creator Intern",
+      "jalur": [],
+      "kategori": "Lainnya",
+      "lokasi": "Jakarta Selatan",
+      "untuk": "Mahasiswa aktif atau fresh graduate Ilmu Komunikasi/Multimedia/Marketing atau terkait",
+      "syarat": [
+        "Mahasiswa aktif atau fresh graduate dari jurusan Ilmu Komunikasi, Multimedia, Marketing, atau bidang terkait",
+        "Mampu menggunakan aplikasi editing seperti Canva atau CapCut menjadi nilai tambah",
+        "Bersedia tampil sebagai talent di depan kamera dalam pembuatan konten"
+      ],
+      "dibuka": null,
+      "deadline": null,
+      "catatan": "Magang, uang saku Rp 2,5-3,5 juta per bulan (tertulis di JobStreet). Kalender konten, produksi, editing, posting. Daftar lewat JobStreet.",
+      "link": "https://id.jobstreet.com/id/job/96424751",
+      "status": "perlu dicek",
+      "dicek": "JobStreet, 12 Des 2026",
+      "fresh_grad": true,
+      "sumber": "JobStreet",
+      "tipe": "magang",
+      "bidang": [
+        "komunikasi"
+      ],
+      "jenis_kerja": [
+        "sales"
+      ],
+      "wilayah": [
+        "jabodetabek"
+      ]
+    },
+    {
+      "id": "sariguna-mt-operational-batch-xi",
+      "perusahaan": "PT Sariguna Primatirta Tbk (Tanobel Food)",
+      "program": "Management Trainee - Operational Batch XI",
+      "jalur": [],
+      "kategori": "Manufaktur",
+      "lokasi": "Jawa Timur (siap ditempatkan di seluruh Indonesia)",
+      "untuk": "Fresh graduate S1 Teknik Mesin, Industri, Kimia, atau Elektro, IPK minimal 3,30",
+      "syarat": [
+        "Bachelor's Degree in Mechanical Engineering, Industrial Engineering, Chemistry Engineering, and Electrical Engineering with GPA minimum of 3.30",
+        "Fresh graduate or Maximum 1 year of work experience",
+        "Proven leadership and management experiences in Campus or Student Organization",
+        "Problem solver with strong data analytical, agile, and have a growth mindset",
+        "Willing to be placed all around Indonesia"
+      ],
+      "dibuka": null,
+      "deadline": null,
+      "catatan": "Penuh waktu. MT fast-track: kelas, on the job, rotasi. Ada BPJS Kesehatan dan Ketenagakerjaan. Tanggal tutup ga tertulis. Daftar lewat JobStreet.",
+      "link": "https://id.jobstreet.com/id/job/96428230",
+      "status": "perlu dicek",
+      "dicek": "JobStreet, 12 Des 2026",
+      "fresh_grad": true,
+      "sumber": "JobStreet",
+      "tipe": "penuh waktu",
+      "bidang": [
+        "teknik"
+      ],
+      "jenis_kerja": [
+        "mt"
+      ],
+      "wilayah": [
+        "jatim"
+      ]
+    },
+    {
+      "id": "cahaya-mas-cemerlang-staf-marketing",
+      "perusahaan": "PT Cahaya Mas Cemerlang",
+      "program": "Staf Marketing Alat Kesehatan",
+      "jalur": [],
+      "kategori": "Lainnya",
+      "lokasi": "Jakarta Timur",
+      "untuk": "Fresh graduate D3/S1, jurusan ga dibatasi",
+      "syarat": [
+        "Pendidikan minimal D3/S1",
+        "Fresh Graduate dipersilahkan melamar",
+        "Berpengalaman di bidang marketing alat kesehatan lebih diutamakan",
+        "Memiliki kemampuan komunikasi & negosiasi yang baik"
+      ],
+      "dibuka": null,
+      "deadline": null,
+      "catatan": "Penuh waktu, gaji Rp 5,5-5,7 juta per bulan (tertulis di JobStreet). Promosi produk kesehatan, analisis pasar, laporan penjualan. Daftar lewat JobStreet.",
+      "link": "https://id.jobstreet.com/id/job/96419589",
+      "status": "perlu dicek",
+      "dicek": "JobStreet, 12 Des 2026",
+      "fresh_grad": true,
+      "sumber": "JobStreet",
+      "tipe": "penuh waktu",
+      "bidang": [
+        "semua"
+      ],
+      "jenis_kerja": [
+        "sales"
+      ],
+      "wilayah": [
+        "jabodetabek"
+      ]
+    },
+    {
+      "id": "sumitomo-forestry-marketing-technical-intern",
+      "perusahaan": "PT Sumitomo Forestry Indonesia",
+      "program": "Marketing Technical Support Internship (4 bulan)",
+      "jalur": [],
+      "kategori": "Lainnya",
+      "lokasi": "Sudirman, Jakarta Selatan",
+      "untuk": "Lulusan S1 Teknik Sipil",
+      "syarat": [
+        "Minimum education: Bachelor's Degree in Civil Engineering",
+        "Excellent in administration",
+        "Proficient in Microsoft Office and AUTOCAD",
+        "Fluent in English, both written and spoken",
+        "Willing to join a 4-month internship program"
+      ],
+      "dibuka": null,
+      "deadline": null,
+      "catatan": "Magang 4 bulan (gantiin karyawan cuti melahirkan), ada uang harian. Baca gambar struktur, kuotasi, koordinasi vendor. Daftar lewat JobStreet.",
+      "link": "https://id.jobstreet.com/id/job/96255143",
+      "status": "perlu dicek",
+      "dicek": "JobStreet, 12 Des 2026",
+      "fresh_grad": true,
+      "sumber": "JobStreet",
+      "tipe": "magang",
+      "bidang": [
+        "teknik"
+      ],
+      "jenis_kerja": [
+        "teknik"
+      ],
+      "wilayah": [
+        "jabodetabek"
+      ]
+    },
+    {
+      "id": "module-intracs-technician-intern",
+      "perusahaan": "PT Module Intracs Yasatama",
+      "program": "Technician Internship (sistem tol)",
+      "jalur": [],
+      "kategori": "Lainnya",
+      "lokasi": "Jakarta (penempatan proyek)",
+      "untuk": "Fresh graduate SMK/D3/S1 Teknik Elektro, Mekatronika, TKJ atau terkait",
+      "syarat": [
+        "Siswa aktif SMK tingkat akhir (PKL) atau Fresh Graduate SMK/D3/S1 jurusan Teknik Elektro, Mekatronika, Teknik Komputer & Jaringan, atau jurusan terkait",
+        "Memiliki pemahaman dasar mengenai instalasi arus kuat/lemah, mekatronika, dan jaringan komputer",
+        "Bersedia mengikuti penempatan proyek sesuai kebutuhan perusahaan"
+      ],
+      "dibuka": null,
+      "deadline": null,
+      "catatan": "Magang, bantu maintenance peralatan sistem tol. Uang saku ga tertulis. Daftar lewat JobStreet.",
+      "link": "https://id.jobstreet.com/id/job/96253271",
+      "status": "perlu dicek",
+      "dicek": "JobStreet, 12 Des 2026",
+      "fresh_grad": true,
+      "sumber": "JobStreet",
+      "tipe": "magang",
+      "bidang": [
+        "teknik",
+        "it"
+      ],
+      "jenis_kerja": [
+        "teknik"
+      ],
+      "wilayah": [
+        "jabodetabek"
+      ]
+    },
+    {
+      "id": "ganesha-operation-staf-akuntansi-bandung",
+      "perusahaan": "PT Pendidikan Ganesha Operation",
+      "program": "Staf Akuntansi",
+      "jalur": [],
+      "kategori": "Pendidikan",
+      "lokasi": "Bandung, Jawa Barat",
+      "untuk": "D3 Akuntansi, fresh graduate dipersilakan",
+      "syarat": [
+        "Pendidikan minimal D3 Akuntansi",
+        "Pengalaman kerja minimal 1 tahun (Fresh graduate dipersilakan melamar)",
+        "Memahami prinsip dasar akuntansi dan penyusunan laporan keuangan",
+        "Mampu mengoperasikan software akuntansi dengan baik"
+      ],
+      "dibuka": null,
+      "deadline": null,
+      "catatan": "Penuh waktu. Pencatatan transaksi dan laporan keuangan. Gaji ga tertulis. Daftar lewat JobStreet.",
+      "link": "https://id.jobstreet.com/id/job/96427244",
+      "status": "perlu dicek",
+      "dicek": "JobStreet, 12 Des 2026",
+      "fresh_grad": true,
+      "sumber": "JobStreet",
+      "tipe": "penuh waktu",
+      "bidang": [
+        "akuntansi"
+      ],
+      "jenis_kerja": [
+        "admin"
+      ],
+      "wilayah": [
+        "jabar"
+      ]
+    },
+    {
+      "id": "nusantara-sawit-sejahtera-accounting-staff",
+      "perusahaan": "PT Nusantara Sawit Sejahtera Tbk",
+      "program": "Accounting Staff (konsolidasi)",
+      "jalur": [],
+      "kategori": "Perkebunan",
+      "lokasi": "Jakarta Selatan (kantor pusat)",
+      "untuk": "S1 Akuntansi, fresh graduate atau pengalaman maksimal 2 tahun",
+      "syarat": [
+        "Bachelor's degree or higher in Accounting from a reputable university",
+        "Fresh graduates and candidates with up to 2 years of relevant work experience are welcome to apply",
+        "Experience in the palm oil plantation industry is preferred",
+        "Willing to travel as required"
+      ],
+      "dibuka": null,
+      "deadline": null,
+      "catatan": "Penuh waktu. Bantu konsolidasi dan review laporan keuangan anak usaha. Gaji ga tertulis. Daftar lewat JobStreet.",
+      "link": "https://id.jobstreet.com/id/job/96427647",
+      "status": "perlu dicek",
+      "dicek": "JobStreet, 12 Des 2026",
+      "fresh_grad": true,
+      "sumber": "JobStreet",
+      "tipe": "penuh waktu",
+      "bidang": [
+        "akuntansi"
+      ],
+      "jenis_kerja": [
+        "admin"
+      ],
+      "wilayah": [
+        "jabodetabek"
+      ]
+    },
+    {
+      "id": "suzuki-accounting-cost-management-staff",
+      "perusahaan": "PT Suzuki Indomobil Motor",
+      "program": "Accounting & Cost Management Staff",
+      "jalur": [],
+      "kategori": "Otomotif",
+      "lokasi": "Jakarta Timur",
+      "untuk": "S1 Akuntansi, IPK minimal 3,00, terbuka untuk fresh graduate",
+      "syarat": [
+        "Bachelor's Degree in Accounting with GPA min. 3.00 from reputable universities",
+        "Having 1 year of work experience as an Accounting / Finance Staff would be an advantage",
+        "Fluent in English (verbal & written)",
+        "Proficient in using Microsoft Excel",
+        "Open for Freshgraduate"
+      ],
+      "dibuka": null,
+      "deadline": null,
+      "catatan": "Penuh waktu. Kelola aset tetap sesuai SOP, PSAK, dan pajak. Ada tunjangan transport, makan, bonus tahunan, asuransi. Daftar lewat JobStreet.",
+      "link": "https://id.jobstreet.com/id/job/96325001",
+      "status": "perlu dicek",
+      "dicek": "JobStreet, 12 Des 2026",
+      "fresh_grad": true,
+      "sumber": "JobStreet",
+      "tipe": "penuh waktu",
+      "bidang": [
+        "akuntansi"
+      ],
+      "jenis_kerja": [
+        "admin"
+      ],
+      "wilayah": [
+        "jabodetabek"
+      ]
+    },
+    {
+      "id": "pangan-lestari-accounting-staff-makassar",
+      "perusahaan": "PT Pangan Lestari",
+      "program": "Accounting Staff",
+      "jalur": [],
+      "kategori": "Lainnya",
+      "lokasi": "Makassar, Sulawesi Selatan",
+      "untuk": "S1 Ekonomi/Akuntansi, terbuka untuk fresh graduate",
+      "syarat": [
+        "Pendidikan minimal S1 dari Jurusan terkait, seperti Ekonomi atau Akuntansi",
+        "Memiliki pengalaman di bidang Akuntansi maupun Administrasi Keuangan menjadi nilai tambah, namun tetap terbuka untuk fresh graduate",
+        "Terampil mengoperasikan Microsoft Excel"
+      ],
+      "dibuka": null,
+      "deadline": null,
+      "catatan": "Penuh waktu. Verifikasi dokumen pengeluaran bank, filing, cek jurnal AR. Gaji ga tertulis. Daftar lewat JobStreet.",
+      "link": "https://id.jobstreet.com/id/job/96403628",
+      "status": "perlu dicek",
+      "dicek": "JobStreet, 12 Des 2026",
+      "fresh_grad": true,
+      "sumber": "JobStreet",
+      "tipe": "penuh waktu",
+      "bidang": [
+        "akuntansi"
+      ],
+      "jenis_kerja": [
+        "admin"
+      ],
+      "wilayah": [
+        "sulawesi"
+      ]
+    },
+    {
+      "id": "kap-trisno-adams-junior-auditor",
+      "perusahaan": "KAP Trisno, Adams & Rekan",
+      "program": "Junior Auditor",
+      "jalur": [],
+      "kategori": "Lainnya",
+      "lokasi": "Jakarta",
+      "untuk": "Fresh graduate S1 Akuntansi, IPK minimal 3,00 (mahasiswa tingkat akhir juga diterima)",
+      "syarat": [
+        "Fresh Graduate S1 Jurusan Akuntansi",
+        "IPK minimal 3,00",
+        "Bersedia ditugaskan di dalam maupun di luar kota",
+        "Bersedia bekerja lembur, bila diperlukan"
+      ],
+      "dibuka": null,
+      "deadline": null,
+      "catatan": "Penuh waktu. Audit eksternal klien lintas industri. Gaji ga tertulis. Daftar lewat JobStreet.",
+      "link": "https://id.jobstreet.com/id/job/96333446",
+      "status": "perlu dicek",
+      "dicek": "JobStreet, 12 Des 2026",
+      "fresh_grad": true,
+      "sumber": "JobStreet",
+      "tipe": "penuh waktu",
+      "bidang": [
+        "akuntansi"
+      ],
+      "jenis_kerja": [
+        "analis"
+      ],
+      "wilayah": [
+        "jabodetabek"
+      ]
+    },
+    {
+      "id": "danamon-banking-officer-trainee-jabodetabek",
+      "perusahaan": "PT Bank Danamon Indonesia Tbk",
+      "program": "Danamon Banking Officer Trainee",
+      "jalur": [],
+      "kategori": "Perbankan",
+      "lokasi": "Jabodetabek",
+      "untuk": "Fresh graduate S1 semua jurusan, IPK minimal 3,00",
+      "syarat": [
+        "Fresh Graduate minimal S1 segala jurusan, IPK Minimal 3.00 atau berpengalaman kerja maksimal 1 tahun",
+        "Memiliki minat di bidang penjualan",
+        "Memiliki kemampuan interpersonal dan komunikasi yang baik",
+        "Berorientasi pada target"
+      ],
+      "dibuka": null,
+      "deadline": null,
+      "catatan": "Kontrak. Program buat nyiapin peserta jadi Relationship Manager (sales) di cabang Danamon. Daftar lewat JobStreet.",
+      "link": "https://id.jobstreet.com/id/job/96339493",
+      "status": "perlu dicek",
+      "dicek": "JobStreet, 12 Des 2026",
+      "fresh_grad": true,
+      "sumber": "JobStreet",
+      "tipe": "kontrak",
+      "bidang": [
+        "semua"
+      ],
+      "jenis_kerja": [
+        "mt",
+        "sales"
+      ],
+      "wilayah": [
+        "jabodetabek"
+      ]
+    },
+    {
+      "id": "bank-mega-retail-funding-training-program",
+      "perusahaan": "PT Bank Mega Tbk",
+      "program": "Retail Funding Training Program",
+      "jalur": [],
+      "kategori": "Perbankan",
+      "lokasi": "Jabodetabek",
+      "untuk": "D3/S1, pengalaman sales cuma diutamakan",
+      "syarat": [
+        "Pendidikan diutamakan D3/S1",
+        "Pengalaman lebih disukai 1-2 tahun di bidang penjualan, funding and wealth, sales, marketing, service ataupun komunikasi",
+        "Siap menjalani ikatan dinas",
+        "Wajib mempunyai smartphone berupa tablet ketika sudah bekerja"
+      ],
+      "dibuka": null,
+      "deadline": null,
+      "catatan": "Penuh waktu dengan ikatan dinas. Cari nasabah baru (funding dan wealth). Ada gaji pokok, komisi, BPJS, THR. Daftar lewat JobStreet.",
+      "link": "https://id.jobstreet.com/id/job/96349519",
+      "status": "perlu dicek",
+      "dicek": "JobStreet, 12 Des 2026",
+      "fresh_grad": true,
+      "sumber": "JobStreet",
+      "tipe": "penuh waktu",
+      "bidang": [
+        "semua"
+      ],
+      "jenis_kerja": [
+        "sales"
+      ],
+      "wilayah": [
+        "jabodetabek"
+      ]
+    },
+    {
+      "id": "rusli-vinilon-accounting-tax-staff",
+      "perusahaan": "PT Rusli Vinilon Sakti",
+      "program": "Accounting & Tax Staff",
+      "jalur": [],
+      "kategori": "Manufaktur",
+      "lokasi": "Jakarta Pusat",
+      "untuk": "S1 Akuntansi, terbuka buat lulusan baru",
+      "syarat": [
+        "Pendidikan minimal S1 Akuntansi",
+        "Memiliki pengalaman minimal 1-2 tahun di bidang yang sama",
+        "Terbuka bagi lulusan baru",
+        "Memahami perpajakan (tax)"
+      ],
+      "dibuka": null,
+      "deadline": null,
+      "catatan": "Penuh waktu. Jurnal, rekonsiliasi bank, laporan bulanan, SPT. Syaratnya nulis pengalaman 1-2 tahun tapi juga terbuka buat lulusan baru. Daftar lewat JobStreet.",
+      "link": "https://id.jobstreet.com/id/job/96397472",
+      "status": "perlu dicek",
+      "dicek": "JobStreet, 12 Des 2026",
+      "fresh_grad": true,
+      "sumber": "JobStreet",
+      "tipe": "penuh waktu",
+      "bidang": [
+        "akuntansi"
+      ],
+      "jenis_kerja": [
+        "admin"
+      ],
+      "wilayah": [
+        "jabodetabek"
+      ]
+    },
+    {
+      "id": "renon-emporio-junior-arsitek-bali",
+      "perusahaan": "CV Renon Property (Emporio Architect)",
+      "program": "Junior Arsitek",
+      "jalur": [],
+      "kategori": "Konstruksi",
+      "lokasi": "Bali",
+      "untuk": "Lulusan S1 Arsitektur, fresh graduate dipersilakan",
+      "syarat": [
+        "Pendidikan minimal S1 Arsitektur",
+        "Fresh Graduate dipersilahkan",
+        "Menguasai Autocad, Photoshop, Sketchup dan Revit",
+        "Memiliki Portfolio dan Hasil Desain Menarik",
+        "Pernah Menghandle Client"
+      ],
+      "dibuka": null,
+      "deadline": null,
+      "catatan": "Penuh waktu. Gaji ga tertulis. Daftar lewat JobStreet.",
+      "link": "https://id.jobstreet.com/id/job/96404680",
+      "status": "perlu dicek",
+      "dicek": "JobStreet, 12 Des 2026",
+      "fresh_grad": true,
+      "sumber": "JobStreet",
+      "tipe": "penuh waktu",
+      "bidang": [
+        "teknik"
+      ],
+      "jenis_kerja": [
+        "teknik"
+      ],
+      "wilayah": [
+        "bali-nusra"
+      ]
+    },
+    {
+      "id": "duraquipt-civil-architect-drafter",
+      "perusahaan": "PT Duraquipt Cemerlang",
+      "program": "Civil (Architect & Drafter)",
+      "jalur": [],
+      "kategori": "Konstruksi",
+      "lokasi": "Depok, Jawa Barat",
+      "untuk": "S1 Teknik Sipil (Drafter) atau S1 Arsitektur (Architect)",
+      "syarat": [
+        "Drafter: Bachelor's Degree (S1) in Civil Engineering; AutoCAD, Revit; ETABS/STAAD/Tekla/SAP",
+        "Architect: Bachelor's Degree (S1) in Architecture; AutoCAD (2D/3D), SketchUp; Revit/BIM, Lumion, Enscape",
+        "Able to prepare Detailed Engineering Design (DED)",
+        "Portfolio link wajib dicantumkan di CV"
+      ],
+      "dibuka": null,
+      "deadline": null,
+      "catatan": "Penuh waktu. Syarat lama pengalaman ga disebut di halaman. Daftar lewat JobStreet.",
+      "link": "https://id.jobstreet.com/id/job/96428569",
+      "status": "perlu dicek",
+      "dicek": "JobStreet, 12 Des 2026",
+      "fresh_grad": false,
+      "sumber": "JobStreet",
+      "tipe": "penuh waktu",
+      "bidang": [
+        "teknik"
+      ],
+      "jenis_kerja": [
+        "teknik"
+      ],
+      "wilayah": [
+        "jabodetabek"
+      ]
+    },
+    {
+      "id": "multikarya-hasilprima-quantity-surveyor",
+      "perusahaan": "PT Multikarya HasilPrima",
+      "program": "Staff Quantity Surveyor",
+      "jalur": [],
+      "kategori": "Konstruksi",
+      "lokasi": "Kabupaten Bekasi, Jawa Barat",
+      "untuk": "D3/S1 Teknik Sipil atau terkait",
+      "syarat": [
+        "Pendidikan minimal D3/S1 Teknik Sipil atau jurusan terkait",
+        "Memiliki pengalaman minimal 1 tahun sebagai Quantity Surveyor di bidang property, estate, konstruksi, atau kawasan industri lebih disukai",
+        "Menguasai perhitungan volume pekerjaan dan analisa harga satuan",
+        "Menguasai Microsoft Excel dan AutoCAD"
+      ],
+      "dibuka": null,
+      "deadline": null,
+      "catatan": "Penuh waktu. Susun BoQ dan RAB, cost control. Pengalaman cuma 'lebih disukai'. Daftar lewat JobStreet.",
+      "link": "https://id.jobstreet.com/id/job/96406449",
+      "status": "perlu dicek",
+      "dicek": "JobStreet, 12 Des 2026",
+      "fresh_grad": false,
+      "sumber": "JobStreet",
+      "tipe": "penuh waktu",
+      "bidang": [
+        "teknik"
+      ],
+      "jenis_kerja": [
+        "teknik"
+      ],
+      "wilayah": [
+        "jabodetabek"
+      ]
+    },
+    {
+      "id": "prima-unggul-persada-drafter-proyek",
+      "perusahaan": "PT Prima Unggul Persada",
+      "program": "Drafter Proyek",
+      "jalur": [],
+      "kategori": "Konstruksi",
+      "lokasi": "Tambun Selatan, Bekasi (HO atau proyek seluruh Indonesia)",
+      "untuk": "SMK/D3/S1 Teknik Gambar Bangunan, Teknik Sipil, Arsitektur, fresh graduate dipersilakan",
+      "syarat": [
+        "Pendidikan minimal SMK/D3/S1 Teknik Gambar Bangunan, Teknik Sipil, Arsitektur, atau bidang terkait",
+        "Pengalaman minimal 2 tahun sebagai Drafter di proyek konstruksi (fresh graduate dipersilakan melamar)",
+        "Menguasai AutoCAD (wajib), SketchUp",
+        "Bersedia ditempatkan di HO maupun proyek seluruh Indonesia"
+      ],
+      "dibuka": null,
+      "deadline": null,
+      "catatan": "Penuh waktu. Gaji ga tertulis. Daftar lewat LinkedIn.",
+      "link": "https://id.linkedin.com/jobs/view/drafter-proyek-at-pt-prima-unggul-persada-4500859964",
+      "status": "perlu dicek",
+      "dicek": "LinkedIn, 12 Des 2026",
+      "fresh_grad": true,
+      "sumber": "LinkedIn",
+      "tipe": "penuh waktu",
+      "bidang": [
+        "teknik"
+      ],
+      "jenis_kerja": [
+        "teknik"
+      ],
+      "wilayah": [
+        "jabodetabek"
+      ]
     }
   ]
 }
