@@ -1,5 +1,5 @@
 {
-  "diperbarui": "2026-12-12",
+  "diperbarui": "2026-12-13",
   "loker": [
     {
       "id": "bca-mt-2026-b2",
@@ -26621,6 +26621,541 @@
       ],
       "wilayah": [
         "jabodetabek"
+      ]
+    },
+    {
+      "id": "solo-murni-mt-production",
+      "perusahaan": "PT Solo Murni",
+      "program": "Management Trainee - Production",
+      "jalur": [],
+      "kategori": "Manufaktur",
+      "lokasi": "Jawa Tengah",
+      "untuk": "Fresh graduate minimal D3 Teknik Industri, Mesin, Manufaktur, Mekatronika, atau teknik lain",
+      "syarat": [
+        "Minimal D3 Teknik Industri, Teknik Mesin, Teknik Manufaktur, Mekatronika, atau teknik lain yang relevan",
+        "Fresh graduate dipersilakan melamar",
+        "Kemampuan analisis data, problem solving, dan potensi kepemimpinan",
+        "Bersedia ditugaskan di bagian produksi"
+      ],
+      "dibuka": null,
+      "deadline": null,
+      "catatan": "Penuh waktu. Program MT produksi: belajar proses produksi, analisis efisiensi, improvement. IPK dan gaji ga tertulis. Daftar lewat JobStreet.",
+      "link": "https://id.jobstreet.com/id/job/96393227",
+      "status": "perlu dicek",
+      "dicek": "JobStreet, 13 Des 2026",
+      "fresh_grad": true,
+      "sumber": "JobStreet",
+      "tipe": "penuh waktu",
+      "bidang": [
+        "teknik"
+      ],
+      "jenis_kerja": [
+        "mt"
+      ],
+      "wilayah": [
+        "jateng"
+      ]
+    },
+    {
+      "id": "duniatex-mt-textile-industry",
+      "perusahaan": "PT Duniatex Group",
+      "program": "Management Trainee for Textile Industry",
+      "jalur": [],
+      "kategori": "Manufaktur",
+      "lokasi": "Jawa Tengah (Karanganyar, Sragen, Sukoharjo, Boyolali, Ungaran, Demak, Pemalang, Pekalongan)",
+      "untuk": "Fresh graduate D3/D4/S1 Teknik Industri, Elektro, Mesin, Mekatronika, Kimia, Tekstil, IPK minimal 3,00",
+      "syarat": [
+        "Minimal D3/D4/S1 Teknik Industri, Elektro, Mesin, Mekatronika, Kimia, Tekstil, atau Kimia Tekstil",
+        "Fresh graduate boleh melamar",
+        "IPK minimal 3,00",
+        "Aktif berorganisasi dan punya jiwa kepemimpinan",
+        "Bersedia ditempatkan di area Jawa Tengah"
+      ],
+      "dibuka": null,
+      "deadline": null,
+      "catatan": "Penuh waktu. Program percepatan karier dengan on the job training, jenjang sampai manajer pabrik. Gaji ga tertulis. Daftar lewat JobStreet.",
+      "link": "https://id.jobstreet.com/id/job/96374265",
+      "status": "perlu dicek",
+      "dicek": "JobStreet, 13 Des 2026",
+      "fresh_grad": true,
+      "sumber": "JobStreet",
+      "tipe": "penuh waktu",
+      "bidang": [
+        "teknik"
+      ],
+      "jenis_kerja": [
+        "mt"
+      ],
+      "wilayah": [
+        "jateng"
+      ]
+    },
+    {
+      "id": "furindo-sakti-ppic-officer",
+      "perusahaan": "PT Furindo Sakti Sejahtera",
+      "program": "PPIC Officer - Manufacturing Industry",
+      "jalur": [],
+      "kategori": "Manufaktur",
+      "lokasi": "Cengkareng, Jakarta Barat",
+      "untuk": "Fresh graduate S1 Teknik Industri atau terkait",
+      "syarat": [
+        "Minimal S1 Teknik Industri atau terkait",
+        "Fresh graduate diperbolehkan melamar",
+        "Pengalaman minimal 1 tahun di PPIC/supply chain diutamakan (bukan wajib)",
+        "Excel (Pivot, Lookup, IF), ERP, capacity planning, scheduling, EOQ, safety stock"
+      ],
+      "dibuka": null,
+      "deadline": null,
+      "catatan": "Penuh waktu. Gaji Rp5,5-7 juta per bulan (tertulis di JobStreet). Senin-Jumat 07.55-17.00, Sabtu sampai 14.00. Daftar lewat JobStreet.",
+      "link": "https://id.jobstreet.com/id/job/96335435",
+      "status": "perlu dicek",
+      "dicek": "JobStreet, 13 Des 2026",
+      "fresh_grad": true,
+      "sumber": "JobStreet",
+      "tipe": "penuh waktu",
+      "bidang": [
+        "teknik"
+      ],
+      "jenis_kerja": [
+        "teknik"
+      ],
+      "wilayah": [
+        "jabodetabek"
+      ]
+    },
+    {
+      "id": "fuji-seiki-ppic-staff-bandung",
+      "perusahaan": "PT Fuji Seiki Indonesia",
+      "program": "PPIC Staff",
+      "jalur": [],
+      "kategori": "Manufaktur",
+      "lokasi": "Bandung, Jawa Barat",
+      "untuk": "D3/S1 Teknik Industri atau terkait, fresh graduate dipersilakan",
+      "syarat": [
+        "Minimal D3/S1 Teknik Industri atau terkait",
+        "Pengalaman minimal 1 tahun di PPIC/Planning/Inventory, fresh graduate dipersilakan melamar",
+        "Excel, ERP/SAP jadi nilai tambah"
+      ],
+      "dibuka": null,
+      "deadline": null,
+      "catatan": "Penuh waktu. Gaji Rp4,7-5,5 juta (tertulis di JobStreet). Planning produksi, cek stok, koordinasi delivery. Daftar lewat JobStreet.",
+      "link": "https://id.jobstreet.com/id/job/96307125",
+      "status": "perlu dicek",
+      "dicek": "JobStreet, 13 Des 2026",
+      "fresh_grad": true,
+      "sumber": "JobStreet",
+      "tipe": "penuh waktu",
+      "bidang": [
+        "teknik"
+      ],
+      "jenis_kerja": [
+        "teknik"
+      ],
+      "wilayah": [
+        "jabar"
+      ]
+    },
+    {
+      "id": "sinergi-selaras-inara-staff-ppic",
+      "perusahaan": "PT Sinergi Selaras Inara",
+      "program": "Staff PPIC",
+      "jalur": [],
+      "kategori": "Manufaktur",
+      "lokasi": "Sidoarjo, Jawa Timur",
+      "untuk": "D3/S1, diutamakan Teknik Industri, fresh graduate dipertimbangkan",
+      "syarat": [
+        "Minimal D3/S1, diutamakan Teknik Industri",
+        "Pengalaman 1-2 tahun di PPIC/manufaktur, fresh graduate dapat dipertimbangkan",
+        "Excel, Word, CorelDraw diutamakan"
+      ],
+      "dibuka": null,
+      "deadline": null,
+      "catatan": "Penuh waktu. Fresh graduate cuma dipertimbangkan. Gaji ga tertulis. Daftar lewat JobStreet.",
+      "link": "https://id.jobstreet.com/id/job/96436414",
+      "status": "perlu dicek",
+      "dicek": "JobStreet, 13 Des 2026",
+      "fresh_grad": false,
+      "sumber": "JobStreet",
+      "tipe": "penuh waktu",
+      "bidang": [
+        "teknik"
+      ],
+      "jenis_kerja": [
+        "teknik"
+      ],
+      "wilayah": [
+        "jatim"
+      ]
+    },
+    {
+      "id": "budi-texindo-staff-ppic",
+      "perusahaan": "PT Budi Texindo Prakarsa",
+      "program": "Staff PPIC",
+      "jalur": [],
+      "kategori": "Manufaktur",
+      "lokasi": "Cikande, Banten",
+      "untuk": "Lulusan minimal D2 Tekstil atau D3 Teknik Industri",
+      "syarat": [
+        "Lulusan minimal D2 Tekstil / D3 Teknik Industri",
+        "Pengalaman PPIC lebih diutamakan (bukan wajib)",
+        "ERP dan Excel untuk forecasting"
+      ],
+      "dibuka": null,
+      "deadline": null,
+      "catatan": "Penuh waktu. Gaji sekitar Rp5,18 juta per bulan (tertulis di JobStreet). Kata fresh graduate ga tertulis jelas. Daftar lewat JobStreet.",
+      "link": "https://id.jobstreet.com/id/job/96434788",
+      "status": "perlu dicek",
+      "dicek": "JobStreet, 13 Des 2026",
+      "fresh_grad": false,
+      "sumber": "JobStreet",
+      "tipe": "penuh waktu",
+      "bidang": [
+        "teknik"
+      ],
+      "jenis_kerja": [
+        "teknik"
+      ],
+      "wilayah": [
+        "jabodetabek"
+      ]
+    },
+    {
+      "id": "superior-prima-electrical-internship",
+      "perusahaan": "PT Superior Prima Sukses Tbk",
+      "program": "Electrical Engineering Internship",
+      "jalur": [],
+      "kategori": "Manufaktur",
+      "lokasi": "Sragen, Jawa Tengah",
+      "untuk": "Mahasiswa minimal semester 5 atau fresh graduate D3/D4/S1 Teknik Elektro/Mekatronika, IPK minimal 3,00",
+      "syarat": [
+        "Mahasiswa aktif minimal semester 5 atau fresh graduate",
+        "IPK minimal 3,00",
+        "D3/D4/S1 Teknik Elektro, Mekatronika, atau relevan",
+        "Belajar wiring diagram EPLAN, pengukuran instalasi listrik, sensor industri",
+        "WFO, tahan debu dan panas"
+      ],
+      "dibuka": null,
+      "deadline": null,
+      "catatan": "Magang. Ada mess, makan, dan uang saku. Daftar lewat JobStreet.",
+      "link": "https://id.jobstreet.com/id/job/96333489",
+      "status": "perlu dicek",
+      "dicek": "JobStreet, 13 Des 2026",
+      "fresh_grad": true,
+      "sumber": "JobStreet",
+      "tipe": "magang",
+      "bidang": [
+        "teknik"
+      ],
+      "jenis_kerja": [
+        "teknik"
+      ],
+      "wilayah": [
+        "jateng"
+      ]
+    },
+    {
+      "id": "superior-prima-production-internship",
+      "perusahaan": "PT Superior Prima Sukses Tbk",
+      "program": "Production Internship",
+      "jalur": [],
+      "kategori": "Manufaktur",
+      "lokasi": "Mojokerto, Lamongan, Sidoarjo, Sragen, Banjarnegara",
+      "untuk": "Mahasiswa minimal semester 5 atau fresh graduate D4/S1 Teknik, IPK minimal 3,00",
+      "syarat": [
+        "Mahasiswa aktif minimal semester 5 atau fresh graduate",
+        "IPK minimal 3,00",
+        "D4/S1 jurusan Teknik",
+        "Belajar produksi, autonomous maintenance, dan penanganan product reject"
+      ],
+      "dibuka": null,
+      "deadline": null,
+      "catatan": "Magang. Ada mess, makan, dan uang saku. WFO. Daftar lewat JobStreet.",
+      "link": "https://id.jobstreet.com/id/job/96340408",
+      "status": "perlu dicek",
+      "dicek": "JobStreet, 13 Des 2026",
+      "fresh_grad": true,
+      "sumber": "JobStreet",
+      "tipe": "magang",
+      "bidang": [
+        "teknik"
+      ],
+      "jenis_kerja": [
+        "teknik"
+      ],
+      "wilayah": [
+        "jatim",
+        "jateng"
+      ]
+    },
+    {
+      "id": "superior-prima-ppic-internship",
+      "perusahaan": "PT Superior Prima Sukses Tbk",
+      "program": "PPIC Internship",
+      "jalur": [],
+      "kategori": "Manufaktur",
+      "lokasi": "Mojokerto, Lamongan, Sidoarjo, Sragen, Banjarnegara",
+      "untuk": "Mahasiswa minimal semester 5 atau fresh graduate D4/S1 Teknik Industri, IPK minimal 3,20",
+      "syarat": [
+        "Mahasiswa aktif minimal semester 5 atau fresh graduate",
+        "IPK minimal 3,20",
+        "D4/S1 Teknik Industri atau relevan",
+        "Time study analysis PPIC"
+      ],
+      "dibuka": null,
+      "deadline": null,
+      "catatan": "Magang. Ada mess, makan, dan uang saku. WFO. Daftar lewat JobStreet.",
+      "link": "https://id.jobstreet.com/id/job/96340392",
+      "status": "perlu dicek",
+      "dicek": "JobStreet, 13 Des 2026",
+      "fresh_grad": true,
+      "sumber": "JobStreet",
+      "tipe": "magang",
+      "bidang": [
+        "teknik"
+      ],
+      "jenis_kerja": [
+        "teknik"
+      ],
+      "wilayah": [
+        "jatim",
+        "jateng"
+      ]
+    },
+    {
+      "id": "yayasan-fransiskus-asisi-relation-media-officer",
+      "perusahaan": "Yayasan Fransiskus Asisi Pelindung",
+      "program": "Relation and Media Officer",
+      "jalur": [],
+      "kategori": "Pendidikan",
+      "lokasi": "Banten",
+      "untuk": "Fresh graduate, cocok buat komunikasi/PR/media",
+      "syarat": [
+        "Fresh graduate disambut",
+        "Pengalaman media, PR, customer service, atau administrasi pendidikan diutamakan (bukan wajib)",
+        "Menulis kuat dalam Bahasa Indonesia dan Inggris",
+        "Paham media sosial, dasar pembuatan konten, dan koordinasi event"
+      ],
+      "dibuka": null,
+      "deadline": null,
+      "catatan": "Penuh waktu. Gaji Rp7-10 juta per bulan (tertulis di JobStreet). Jurusan dan IPK ga tertulis. Daftar lewat JobStreet.",
+      "link": "https://id.jobstreet.com/id/job/96425448",
+      "status": "perlu dicek",
+      "dicek": "JobStreet, 13 Des 2026",
+      "fresh_grad": true,
+      "sumber": "JobStreet",
+      "tipe": "penuh waktu",
+      "bidang": [
+        "komunikasi"
+      ],
+      "jenis_kerja": [
+        "lainnya"
+      ],
+      "wilayah": [
+        "jabodetabek"
+      ]
+    },
+    {
+      "id": "alpinika-libby-content-creator-intern",
+      "perusahaan": "PT Alpinika Unggul (Libby)",
+      "program": "Content Creator Intern",
+      "jalur": [],
+      "kategori": "Retail",
+      "lokasi": "Jakarta Barat",
+      "untuk": "Mahasiswa tingkat akhir atau fresh graduate maksimal 1 tahun, diutamakan Komunikasi, Marketing, DKV, Film",
+      "syarat": [
+        "Mahasiswa tingkat akhir atau fresh graduate maksimal 1 tahun",
+        "Diutamakan jurusan Komunikasi, Marketing, DKV, Film",
+        "Nyaman tampil di depan kamera dan punya portofolio konten",
+        "Aktif di TikTok"
+      ],
+      "dibuka": null,
+      "deadline": null,
+      "catatan": "Magang. Tampil on-cam buat TikTok/Reels, bantu produksi dan editing, riset tren, tulis hook dan caption. Daftar lewat JobStreet.",
+      "link": "https://id.jobstreet.com/id/job/96257204",
+      "status": "perlu dicek",
+      "dicek": "JobStreet, 13 Des 2026",
+      "fresh_grad": true,
+      "sumber": "JobStreet",
+      "tipe": "magang",
+      "bidang": [
+        "komunikasi"
+      ],
+      "jenis_kerja": [
+        "sales"
+      ],
+      "wilayah": [
+        "jabodetabek"
+      ]
+    },
+    {
+      "id": "kosmetika-cantik-public-relation-staff",
+      "perusahaan": "PT Kosmetika Cantik Indonesia",
+      "program": "Public Relation Staff",
+      "jalur": [],
+      "kategori": "FMCG (kosmetik)",
+      "lokasi": "Jakarta Selatan",
+      "untuk": "S1 Komunikasi/PR/Marcomm/Digital Marketing/Manajemen, fresh graduate dengan pengalaman organisasi/magang boleh",
+      "syarat": [
+        "S1 Ilmu Komunikasi, PR, Marcomm, Digital Marketing, Manajemen, atau terkait",
+        "Pengalaman minimal 1 tahun di PR/Marcomm, fresh graduate dengan organisasi/magang relevan dipersilakan",
+        "Menguasai MS Office, Google Workspace, Canva",
+        "Copywriting baik, bersedia dinas"
+      ],
+      "dibuka": null,
+      "deadline": null,
+      "catatan": "Kontrak. Mendukung operasional PR brand. Daftar lewat JobStreet.",
+      "link": "https://id.jobstreet.com/id/job/96266040",
+      "status": "perlu dicek",
+      "dicek": "JobStreet, 13 Des 2026",
+      "fresh_grad": true,
+      "sumber": "JobStreet",
+      "tipe": "kontrak",
+      "bidang": [
+        "komunikasi"
+      ],
+      "jenis_kerja": [
+        "lainnya"
+      ],
+      "wilayah": [
+        "jabodetabek"
+      ]
+    },
+    {
+      "id": "hygienis-legal-perkebunan",
+      "perusahaan": "PT Hygienis Environmental Service",
+      "program": "Legal Perkebunan",
+      "jalur": [],
+      "kategori": "Hukum",
+      "lokasi": "Tangerang, Banten",
+      "untuk": "S1 Hukum, fresh graduate dengan pengalaman magang relevan disambut",
+      "syarat": [
+        "S1 Hukum",
+        "Pengalaman 1-2 tahun sebagai legal officer, fresh graduate dengan magang relevan boleh melamar",
+        "Paham OSS, LKPM, dan pelaporan korporasi",
+        "Bahasa Inggris lisan dan tulisan baik"
+      ],
+      "dibuka": null,
+      "deadline": null,
+      "catatan": "Penuh waktu. Gaji Rp6-8 juta (tertulis di JobStreet). Urus HGU/HGB, perizinan NIB, draf kontrak/NDA/MoU. Syarat pengalaman ambigu, cek dulu. Daftar lewat JobStreet.",
+      "link": "https://id.jobstreet.com/id/job/96255697",
+      "status": "perlu dicek",
+      "dicek": "JobStreet, 13 Des 2026",
+      "fresh_grad": false,
+      "sumber": "JobStreet",
+      "tipe": "penuh waktu",
+      "bidang": [
+        "hukum"
+      ],
+      "jenis_kerja": [
+        "lainnya"
+      ],
+      "wilayah": [
+        "jabodetabek"
+      ]
+    },
+    {
+      "id": "thiess-eoi-engineer-environmental",
+      "perusahaan": "Thiess (Indonesia Capability Hub)",
+      "program": "Expression of Interest - Engineer Environmental",
+      "jalur": [],
+      "kategori": "Pertambangan",
+      "lokasi": "Balikpapan, Kalimantan Timur",
+      "untuk": "Lulusan Teknik Lingkungan, Teknik Sipil, atau sejenis (LinkedIn: entry level)",
+      "syarat": [
+        "Kualifikasi Environmental Engineering, Civil Engineering, atau sejenis",
+        "Pengalaman di lingkungan tambang, konstruksi sipil, atau industri berat (preferably site-based), jumlah tahun ga tertulis",
+        "Pengalaman desain rehabilitasi, drainase, atau kontrol erosi",
+        "Software AutoCAD dan Bluebeam, Vulcan dan Deswik.CAD disebut"
+      ],
+      "dibuka": "2026-12-12",
+      "deadline": null,
+      "catatan": "Penuh waktu. Input lingkungan ke mine planning, dewatering, analisis aliran air permukaan, data monitoring lingkungan. Syarat pengalaman agak berat buat fresh grad, cek dulu. Daftar lewat LinkedIn.",
+      "link": "https://id.linkedin.com/jobs/view/expression-of-interest-engineer-environmental-at-thiess-4492926105",
+      "status": "perlu dicek",
+      "dicek": "LinkedIn, 13 Des 2026",
+      "fresh_grad": false,
+      "sumber": "LinkedIn",
+      "tipe": "penuh waktu",
+      "bidang": [
+        "teknik",
+        "sains"
+      ],
+      "jenis_kerja": [
+        "teknik"
+      ],
+      "wilayah": [
+        "kalimantan"
+      ]
+    },
+    {
+      "id": "fugro-geotechnical-lab-qaqc-engineer",
+      "perusahaan": "Fugro",
+      "program": "Geotechnical Laboratory QAQC Engineer",
+      "jalur": [],
+      "kategori": "Geosains dan energi",
+      "lokasi": "Jakarta",
+      "untuk": "Entry level, lulusan Teknik Geoteknik/Sipil atau bidang sains/numerik yang relevan",
+      "syarat": [
+        "Degree di Geotechnical/Civil engineering atau bidang ilmiah/numerik yang relevan",
+        "Pengalaman relevan, idealnya mengolah dataset (jumlah tahun ga tertulis), pengalaman lab geoteknik diutamakan",
+        "Excel dan macro mahir",
+        "ISO 17025 KAN dan standar ASTM/ISO 17892 jadi nilai tambah",
+        "Bahasa Inggris"
+      ],
+      "dibuka": "2026-12-09",
+      "deadline": null,
+      "catatan": "Penuh waktu. Olah, validasi, dan sajikan data geo, QC output, perbaiki workflow. Lamaran cuma diterima lewat situs karier Fugro.",
+      "link": "https://id.linkedin.com/jobs/view/geotechnical-laboratory-qaqc-engineer-at-fugro-4483624410",
+      "status": "perlu dicek",
+      "dicek": "LinkedIn, 13 Des 2026",
+      "fresh_grad": true,
+      "sumber": "LinkedIn",
+      "tipe": "penuh waktu",
+      "bidang": [
+        "teknik",
+        "sains",
+        "data"
+      ],
+      "jenis_kerja": [
+        "analis",
+        "teknik"
+      ],
+      "wilayah": [
+        "jabodetabek"
+      ]
+    },
+    {
+      "id": "soilens-geologist-bandung",
+      "perusahaan": "PT Soilens",
+      "program": "Geologist",
+      "jalur": [],
+      "kategori": "Konsultan",
+      "lokasi": "Bandung, Jawa Barat",
+      "untuk": "S1 Teknik Geologi",
+      "syarat": [
+        "Pendidikan S1 Teknik Geologi",
+        "Pengalaman lapangan minimal 1 tahun",
+        "Bersedia dinas luar kota, bahasa Inggris lebih disukai",
+        "Sertifikat kompetensi kerja sipil jadi nilai tambah"
+      ],
+      "dibuka": null,
+      "deadline": null,
+      "catatan": "Penuh waktu. Koordinasi klien, pimpin kerja lapangan, ambil dan uji sampel tanah/batuan, susun laporan. Gaji ga tertulis. Daftar lewat JobStreet.",
+      "link": "https://id.jobstreet.com/id/job/96406193",
+      "status": "perlu dicek",
+      "dicek": "JobStreet, 13 Des 2026",
+      "fresh_grad": false,
+      "sumber": "JobStreet",
+      "tipe": "penuh waktu",
+      "bidang": [
+        "sains",
+        "teknik"
+      ],
+      "jenis_kerja": [
+        "teknik"
+      ],
+      "wilayah": [
+        "jabar"
       ]
     }
   ]
