@@ -27157,6 +27157,786 @@
       "wilayah": [
         "jabar"
       ]
+    },
+    {
+      "id": "mitra-sukses-agrindo-marketing-data-analyst",
+      "perusahaan": "PT Mitra Sukses Agrindo",
+      "program": "Marketing Data Analyst",
+      "jalur": [],
+      "kategori": "Agribisnis (pupuk sawit)",
+      "lokasi": "Tanah Sareal, Bogor, Jawa Barat",
+      "untuk": "Fresh graduate S1 semua jurusan",
+      "syarat": [
+        "S1 semua jurusan, diutamakan statistika, ekonomi, agribisnis, pertanian, matematika, bisnis, atau teknik industri",
+        "Fresh graduate dipersilakan melamar",
+        "Excel kuat (PivotTable, XLOOKUP, SUMIFS)",
+        "Pengalaman analisis data/sales dan software Accurate jadi nilai tambah",
+        "Bersedia tugas luar kota, mulai awal Januari 2027"
+      ],
+      "dibuka": null,
+      "deadline": "2026-12-18",
+      "catatan": "Kontrak 1 tahun, bisa diperpanjang. Analisis data penjualan dan pasar sawit, cari calon pelanggan, riset pasar pakai AI, input SO di Accurate. Lamar lewat email CV plus 1 contoh karya data (data fiktif boleh), alamat email ada di halaman JobStreet. Tutup 18 Des 2026 atau lebih cepat kalau udah keisi.",
+      "link": "https://id.jobstreet.com/id/job/96436655",
+      "status": "perlu dicek",
+      "dicek": "JobStreet, 13 Des 2026",
+      "fresh_grad": true,
+      "sumber": "JobStreet",
+      "tipe": "kontrak",
+      "bidang": [
+        "data",
+        "pertanian"
+      ],
+      "jenis_kerja": [
+        "analis"
+      ],
+      "wilayah": [
+        "jabar"
+      ]
+    },
+    {
+      "id": "aroma-prima-livindo-data-analyst-sales",
+      "perusahaan": "PT Aroma Prima Livindo",
+      "program": "Data Analyst (Sales FMCG)",
+      "jalur": [],
+      "kategori": "FMCG",
+      "lokasi": "Cipondoh (Greenlake City), Tangerang, Banten",
+      "untuk": "S1 Statistika, Matematika, Ilmu Komputer/SI, Ekonomi/Manajemen, atau bidang kuantitatif",
+      "syarat": [
+        "S1 Statistika, Matematika, Ilmu Komputer/Sistem Informasi, Ekonomi/Manajemen, atau bidang kuantitatif terkait",
+        "Pengalaman analisa sales di manufaktur/FMCG jadi nilai plus (bukan wajib)",
+        "Mahir Excel (vlookup, hlookup)",
+        "Familiar dengan database sales",
+        "Bisa gabung secepatnya, WFO"
+      ],
+      "dibuka": null,
+      "deadline": null,
+      "catatan": "Penuh waktu. Olah dan analisa data sales, teknik statistik, laporan rutin, pelihara database. Sertifikasi data analytics/SQL/BI nilai tambah. Interview offline di head office. Gaji ga tertulis. Daftar lewat JobStreet.",
+      "link": "https://id.jobstreet.com/id/job/96435826",
+      "status": "perlu dicek",
+      "dicek": "JobStreet, 13 Des 2026",
+      "fresh_grad": true,
+      "sumber": "JobStreet",
+      "tipe": "penuh waktu",
+      "bidang": [
+        "data"
+      ],
+      "jenis_kerja": [
+        "analis"
+      ],
+      "wilayah": [
+        "jabodetabek"
+      ]
+    },
+    {
+      "id": "mitracomm-data-analyst-support-makassar",
+      "perusahaan": "PT Mitracomm Ekasarana",
+      "program": "Data Analyst Support",
+      "jalur": [],
+      "kategori": "Layanan IT dan BPO",
+      "lokasi": "Makassar, Sulawesi Selatan",
+      "untuk": "D3/S1, diutamakan IT, Statistika, Matematika",
+      "syarat": [
+        "D3/S1, diutamakan IT, Statistika, Matematika, atau bidang relevan",
+        "SQL wajib buat query dan olah data besar",
+        "Excel mahir (pivot, XLOOKUP)",
+        "Python nilai tambah"
+      ],
+      "dibuka": null,
+      "deadline": null,
+      "catatan": "Kontrak. Gaji Rp4,6-6,2 juta per bulan (tertulis di JobStreet). Data cleaning, transformasi, otomatisasi, laporan performa penjualan. Pengalaman ga tertulis wajib. Daftar lewat JobStreet.",
+      "link": "https://id.jobstreet.com/id/job/96376493",
+      "status": "perlu dicek",
+      "dicek": "JobStreet, 13 Des 2026",
+      "fresh_grad": true,
+      "sumber": "JobStreet",
+      "tipe": "kontrak",
+      "bidang": [
+        "data",
+        "it"
+      ],
+      "jenis_kerja": [
+        "analis"
+      ],
+      "wilayah": [
+        "sulawesi"
+      ]
+    },
+    {
+      "id": "bukit-inti-makmur-data-analyst-sidoarjo",
+      "perusahaan": "PT Bukit Inti Makmur Abadi",
+      "program": "Data Analyst Staff",
+      "jalur": [],
+      "kategori": "Distribusi FMCG",
+      "lokasi": "Sidoarjo, Jawa Timur",
+      "untuk": "S1 Statistik, Matematika, Teknik Industri, SI, Informatika, Manajemen, atau terkait",
+      "syarat": [
+        "S1 Statistik, Matematika, Teknik Industri, Sistem Informasi, Teknik Informatika, Manajemen, atau terkait",
+        "Pengalaman 1-2 tahun, fresh graduate dipertimbangkan kalau kemampuan teknis kuat",
+        "Excel menengah-lanjut dan SQL",
+        "Power BI/Tableau nilai tambah"
+      ],
+      "dibuka": null,
+      "deadline": null,
+      "catatan": "Penuh waktu. Olah dan rekonsiliasi data besar distributor. Fresh grad cuma dipertimbangkan. Lamar lewat email di halaman JobStreet.",
+      "link": "https://id.jobstreet.com/id/job/96419155",
+      "status": "perlu dicek",
+      "dicek": "JobStreet, 13 Des 2026",
+      "fresh_grad": false,
+      "sumber": "JobStreet",
+      "tipe": "penuh waktu",
+      "bidang": [
+        "data"
+      ],
+      "jenis_kerja": [
+        "analis"
+      ],
+      "wilayah": [
+        "jatim"
+      ]
+    },
+    {
+      "id": "karya-anugerah-jaya-data-analyst-sidoarjo",
+      "perusahaan": "PT Karya Anugerah Jaya",
+      "program": "Data Analyst",
+      "jalur": [],
+      "kategori": "Distribusi",
+      "lokasi": "Sidoarjo, Jawa Timur",
+      "untuk": "S1 semua jurusan, fresh graduate dipersilakan",
+      "syarat": [
+        "S1 semua jurusan",
+        "Tertulis pengalaman minimal 2 tahun, tapi fresh graduate dipersilakan melamar",
+        "Familiar dengan Accurate"
+      ],
+      "dibuka": null,
+      "deadline": null,
+      "catatan": "Kontrak. Gaji sekitar Rp5,2 juta per bulan (tertulis di JobStreet). Analisa data penjualan, hitung insentif marketing dan gaji, siapkan kontrak kerja, jadi lebih ke admin HR dan keuangan. Syarat pengalaman ambigu, cek dulu.",
+      "link": "https://id.jobstreet.com/id/job/96434345",
+      "status": "perlu dicek",
+      "dicek": "JobStreet, 13 Des 2026",
+      "fresh_grad": false,
+      "sumber": "JobStreet",
+      "tipe": "kontrak",
+      "bidang": [
+        "data",
+        "akuntansi"
+      ],
+      "jenis_kerja": [
+        "analis",
+        "admin"
+      ],
+      "wilayah": [
+        "jatim"
+      ]
+    },
+    {
+      "id": "cv-maju-jaya-marketing-analyst-bandung",
+      "perusahaan": "CV Maju Jaya",
+      "program": "Marketing Analyst",
+      "jalur": [],
+      "kategori": "Perdagangan",
+      "lokasi": "Bandung, Jawa Barat",
+      "untuk": "S1, diutamakan Marketing, Manajemen, Statistika, Ekonomi",
+      "syarat": [
+        "S1, diutamakan Marketing, Manajemen, Statistika, Ekonomi, atau terkait",
+        "Pengalaman cuma nilai tambah"
+      ],
+      "dibuka": null,
+      "deadline": null,
+      "catatan": "Kontrak. Analisis data penjualan dan pemasaran, tren pasar, dashboard dan laporan berkala, rekomendasi strategi. Profil perusahaan tipis, cek dulu. Daftar lewat JobStreet.",
+      "link": "https://id.jobstreet.com/id/job/96427822",
+      "status": "perlu dicek",
+      "dicek": "JobStreet, 13 Des 2026",
+      "fresh_grad": true,
+      "sumber": "JobStreet",
+      "tipe": "kontrak",
+      "bidang": [
+        "data",
+        "bisnis"
+      ],
+      "jenis_kerja": [
+        "analis"
+      ],
+      "wilayah": [
+        "jabar"
+      ]
+    },
+    {
+      "id": "asuransi-cakrawala-proteksi-programmer",
+      "perusahaan": "PT Asuransi Cakrawala Proteksi Indonesia",
+      "program": "Programmer",
+      "jalur": [],
+      "kategori": "Asuransi",
+      "lokasi": "Kemayoran, Jakarta Pusat",
+      "untuk": "Fresh graduate S1 Informatika/Sistem Informasi",
+      "syarat": [
+        "S1 Teknik Informatika, Sistem Informasi, atau terkait",
+        "Fresh graduate dipersilakan",
+        "Dasar pemrograman, HTML/CSS/JavaScript, dasar database (MySQL/MariaDB/PostgreSQL)",
+        "Portofolio, Git, framework nilai tambah"
+      ],
+      "dibuka": null,
+      "deadline": null,
+      "catatan": "Penuh waktu. Bantu pengembangan aplikasi internal. Gaji ga tertulis. Daftar lewat JobStreet.",
+      "link": "https://id.jobstreet.com/id/job/96430702",
+      "status": "perlu dicek",
+      "dicek": "JobStreet, 13 Des 2026",
+      "fresh_grad": true,
+      "sumber": "JobStreet",
+      "tipe": "penuh waktu",
+      "bidang": [
+        "it"
+      ],
+      "jenis_kerja": [
+        "teknik"
+      ],
+      "wilayah": [
+        "jabodetabek"
+      ]
+    },
+    {
+      "id": "asuransi-raksa-pratikara-it-programmer",
+      "perusahaan": "PT Asuransi Raksa Pratikara",
+      "program": "IT Programmer Officer",
+      "jalur": [],
+      "kategori": "Asuransi",
+      "lokasi": "Jakarta Pusat",
+      "untuk": "Fresh graduate S1 Computer Science/IT/SI, IPK minimal 2,75",
+      "syarat": [
+        "S1 Computer Science, IT, Sistem Informasi, atau terkait",
+        "IPK minimal 2,75",
+        "Fresh graduate dipersilakan, magang atau proyek jadi nilai plus"
+      ],
+      "dibuka": null,
+      "deadline": null,
+      "catatan": "Penuh waktu. Gaji Rp8,5-10 juta per bulan (tertulis di JobStreet). Kembangkan dan rawat aplikasi web/mobile, integrasi API, testing, deployment. Daftar lewat JobStreet.",
+      "link": "https://id.jobstreet.com/id/job/96371663",
+      "status": "perlu dicek",
+      "dicek": "JobStreet, 13 Des 2026",
+      "fresh_grad": true,
+      "sumber": "JobStreet",
+      "tipe": "penuh waktu",
+      "bidang": [
+        "it"
+      ],
+      "jenis_kerja": [
+        "teknik"
+      ],
+      "wilayah": [
+        "jabodetabek"
+      ]
+    },
+    {
+      "id": "indomobil-finance-it-programmer-staff",
+      "perusahaan": "PT Indomobil Finance Indonesia",
+      "program": "IT Programmer Staff",
+      "jalur": [],
+      "kategori": "Pembiayaan",
+      "lokasi": "Jakarta Timur",
+      "untuk": "Fresh graduate S1 Informatika/Ilmu Komputer/SI/Komputer Akuntansi, IPK minimal 2,75",
+      "syarat": [
+        "S1 Teknik Informatika, Ilmu Komputer, Sistem Informasi, atau Komputer Akuntansi",
+        "IPK minimal 2,75",
+        "Fresh graduate atau pengalaman 1 tahun",
+        "SQL Server, ASP.NET, Crystal Report, HTML, CSS"
+      ],
+      "dibuka": null,
+      "deadline": null,
+      "catatan": "Penuh waktu. Kembangkan, uji, dan rawat aplikasi, dokumentasi teknis. Gaji ga tertulis. Daftar lewat JobStreet.",
+      "link": "https://id.jobstreet.com/id/job/96382923",
+      "status": "perlu dicek",
+      "dicek": "JobStreet, 13 Des 2026",
+      "fresh_grad": true,
+      "sumber": "JobStreet",
+      "tipe": "penuh waktu",
+      "bidang": [
+        "it"
+      ],
+      "jenis_kerja": [
+        "teknik"
+      ],
+      "wilayah": [
+        "jabodetabek"
+      ]
+    },
+    {
+      "id": "dkm-junior-full-stack-developer-ai",
+      "perusahaan": "Data Knowledge Management Pte. Ltd",
+      "program": "Junior Full Stack Developer (AI-Assisted Development)",
+      "jalur": [],
+      "kategori": "Teknologi",
+      "lokasi": "Jakarta",
+      "untuk": "Fresh graduate bidang IT",
+      "syarat": [
+        "Fresh graduate dipersilakan",
+        "Dasar pemrograman dan logika kuat",
+        "Syarat jurusan belum kebaca lengkap, cek di halaman"
+      ],
+      "dibuka": null,
+      "deadline": null,
+      "catatan": "Penuh waktu. Bangun web app, portal, dashboard, backend, dan otomasi proses bisnis dengan bantuan AI tools. Daftar lewat JobStreet.",
+      "link": "https://id.jobstreet.com/id/job/96408738",
+      "status": "perlu dicek",
+      "dicek": "JobStreet, 13 Des 2026",
+      "fresh_grad": true,
+      "sumber": "JobStreet",
+      "tipe": "penuh waktu",
+      "bidang": [
+        "it"
+      ],
+      "jenis_kerja": [
+        "teknik"
+      ],
+      "wilayah": [
+        "jabodetabek"
+      ]
+    },
+    {
+      "id": "celerates-junior-software-qa",
+      "perusahaan": "PT Mitra Talenta Grup (Celerates)",
+      "program": "Junior Software Quality Assurance (klien perbankan)",
+      "jalur": [],
+      "kategori": "Teknologi",
+      "lokasi": "Gambir, Jakarta Pusat",
+      "untuk": "S1 IT/Computer Science/SI, pengalaman maksimal 1 tahun",
+      "syarat": [
+        "S1 IT, Computer Science, Sistem Informasi, atau terkait",
+        "Pengalaman manual testing/QA maksimal 1 tahun, fresh grad cocok",
+        "Paham SDLC/STLC dan Agile"
+      ],
+      "dibuka": null,
+      "deadline": null,
+      "catatan": "Kontrak. Gaji Rp5-6,5 juta per bulan (tertulis di JobStreet). Susun test case, eksekusi, bug report, regression testing web/mobile. Cara daftar lewat tautan di iklan.",
+      "link": "https://id.jobstreet.com/id/job/96417882",
+      "status": "perlu dicek",
+      "dicek": "JobStreet, 13 Des 2026",
+      "fresh_grad": true,
+      "sumber": "JobStreet",
+      "tipe": "kontrak",
+      "bidang": [
+        "it"
+      ],
+      "jenis_kerja": [
+        "teknik"
+      ],
+      "wilayah": [
+        "jabodetabek"
+      ]
+    },
+    {
+      "id": "envitec-junior-process-engineer-dumai",
+      "perusahaan": "PT Envitec Multi Indonesia",
+      "program": "Junior Process Engineer",
+      "jalur": [],
+      "kategori": "Industri proses",
+      "lokasi": "Dumai, Riau",
+      "untuk": "Fresh graduate D3/S1 Teknik Kimia",
+      "syarat": [
+        "Minimal D3/S1 Teknik Kimia",
+        "Fresh graduate terbuka, atau pengalaman 1-2 tahun di industri proses",
+        "Paham mass/heat balance, fluid mechanics, baca PFD dan P&ID",
+        "AutoCAD dan Aspen HYSYS nilai tambah",
+        "Bersedia kerja di lapangan"
+      ],
+      "dibuka": null,
+      "deadline": null,
+      "catatan": "Penuh waktu. Bantu evaluasi dan rancang proses produksi, analisis data efisiensi, update SOP, troubleshooting. Gaji ga tertulis. Daftar lewat JobStreet.",
+      "link": "https://id.jobstreet.com/id/job/96347224",
+      "status": "perlu dicek",
+      "dicek": "JobStreet, 13 Des 2026",
+      "fresh_grad": true,
+      "sumber": "JobStreet",
+      "tipe": "penuh waktu",
+      "bidang": [
+        "teknik"
+      ],
+      "jenis_kerja": [
+        "teknik"
+      ],
+      "wilayah": [
+        "sumatera"
+      ]
+    },
+    {
+      "id": "klinik-asta-medika-apoteker-yogyakarta",
+      "perusahaan": "Klinik Asta Medika",
+      "program": "Apoteker Penanggung Jawab",
+      "jalur": [],
+      "kategori": "Kesehatan",
+      "lokasi": "Yogyakarta, DI Yogyakarta",
+      "untuk": "Apoteker dengan STRA, fresh graduate welcome",
+      "syarat": [
+        "Apoteker, wajib punya STRA",
+        "Fresh graduate welcome",
+        "Diutamakan domisili Yogyakarta"
+      ],
+      "dibuka": null,
+      "deadline": null,
+      "catatan": "Penuh waktu. Deskripsi tugas di iklan singkat banget, cek dulu. Daftar lewat JobStreet.",
+      "link": "https://id.jobstreet.com/id/job/95903867",
+      "status": "perlu dicek",
+      "dicek": "JobStreet, 13 Des 2026",
+      "fresh_grad": true,
+      "sumber": "JobStreet",
+      "tipe": "penuh waktu",
+      "bidang": [
+        "kesehatan"
+      ],
+      "jenis_kerja": [
+        "lainnya"
+      ],
+      "wilayah": [
+        "jateng"
+      ]
+    },
+    {
+      "id": "alfamidi-apoteker-head-office",
+      "perusahaan": "Alfamidi",
+      "program": "Apoteker, Head Office",
+      "jalur": [],
+      "kategori": "Retail",
+      "lokasi": "Tangerang, Banten",
+      "untuk": "S1 Profesi Apoteker dengan SIPA aktif",
+      "syarat": [
+        "S1 Profesi Apoteker",
+        "SIPA aktif yang ga dipakai di tempat lain",
+        "Paham CDOB dan proses bisnis PBF",
+        "SIM A aktif, MS Office, kemampuan negosiasi"
+      ],
+      "dibuka": null,
+      "deadline": null,
+      "catatan": "Penuh waktu. Pastikan pengelolaan obat sesuai sistem mutu dan regulasi. Syarat pengalaman ga tertulis, cek dulu. Daftar lewat JobStreet.",
+      "link": "https://id.jobstreet.com/id/job/96363283",
+      "status": "perlu dicek",
+      "dicek": "JobStreet, 13 Des 2026",
+      "fresh_grad": false,
+      "sumber": "JobStreet",
+      "tipe": "penuh waktu",
+      "bidang": [
+        "kesehatan"
+      ],
+      "jenis_kerja": [
+        "lainnya"
+      ],
+      "wilayah": [
+        "jabodetabek"
+      ]
+    },
+    {
+      "id": "prigen-timur-berkah-ahli-gizi-mbg",
+      "perusahaan": "PT Prigen Timur Berkah",
+      "program": "Ahli Gizi (dapur MBG)",
+      "jalur": [],
+      "kategori": "Katering dan gizi",
+      "lokasi": "Surabaya, penempatan seluruh Jawa Timur",
+      "untuk": "Lulusan Gizi, Kesehatan Masyarakat, atau Teknologi Pangan",
+      "syarat": [
+        "Lulusan Ahli Gizi, Kesehatan Masyarakat, atau Teknologi Pangan",
+        "Paham menu berdasarkan AKG, HACCP, dan keamanan pangan",
+        "Bersedia pakai laptop pribadi dan tinggal di mess dapur",
+        "Siap ditempatkan di seluruh Jawa Timur"
+      ],
+      "dibuka": null,
+      "deadline": null,
+      "catatan": "Penuh waktu. Gaji Rp4,8-5 juta per bulan (tertulis di JobStreet). Pengalaman ga disebut. Daftar lewat JobStreet.",
+      "link": "https://id.jobstreet.com/id/job/96336877",
+      "status": "perlu dicek",
+      "dicek": "JobStreet, 13 Des 2026",
+      "fresh_grad": true,
+      "sumber": "JobStreet",
+      "tipe": "penuh waktu",
+      "bidang": [
+        "kesehatan"
+      ],
+      "jenis_kerja": [
+        "lainnya"
+      ],
+      "wilayah": [
+        "jatim"
+      ]
+    },
+    {
+      "id": "mitra-keluarga-perawat-training-center",
+      "perusahaan": "Mitra Keluarga",
+      "program": "Perawat Pelaksana (Training Center Management Keperawatan)",
+      "jalur": [],
+      "kategori": "Kesehatan",
+      "lokasi": "Jabodetabek",
+      "untuk": "Fresh graduate S1 Keperawatan Profesi Ners",
+      "syarat": [
+        "S1 Keperawatan Profesi Ners",
+        "Terbuka buat fresh graduate maupun berpengalaman"
+      ],
+      "dibuka": null,
+      "deadline": null,
+      "catatan": "Penuh waktu. Pelatihan 6 bulan tanpa biaya dengan uang saku bulanan, lalu ditempatkan sebagai perawat di cabang Mitra Keluarga Jabodetabek. Daftar lewat JobStreet.",
+      "link": "https://id.jobstreet.com/id/job/96427982",
+      "status": "perlu dicek",
+      "dicek": "JobStreet, 13 Des 2026",
+      "fresh_grad": true,
+      "sumber": "JobStreet",
+      "tipe": "penuh waktu",
+      "bidang": [
+        "kesehatan"
+      ],
+      "jenis_kerja": [
+        "lainnya"
+      ],
+      "wilayah": [
+        "jabodetabek"
+      ]
+    },
+    {
+      "id": "hermina-apoteker",
+      "perusahaan": "RS Hermina",
+      "program": "Apoteker",
+      "jalur": [],
+      "kategori": "Kesehatan",
+      "lokasi": "Cabang RS Hermina (lokasi ga tertulis di daftar)",
+      "untuk": "Lulusan profesi Apoteker, pengalaman 0 tahun",
+      "syarat": [
+        "Pendidikan profesi Apoteker",
+        "Pengalaman 0 tahun (tertulis di daftar)"
+      ],
+      "dibuka": null,
+      "deadline": "2027-06-30",
+      "catatan": "Penuh waktu. Kebaca dari daftar lowongan kategori Penunjang Medis, detail dan lokasi cek di halaman. Batas tayang 30 Jun 2027.",
+      "link": "https://www.herminahospitals.com/id/careers",
+      "status": "terverifikasi",
+      "dicek": "Situs karier resmi RS Hermina, 13 Des 2026",
+      "fresh_grad": true,
+      "sumber": "Situs karier resmi RS Hermina",
+      "tipe": "penuh waktu",
+      "bidang": [
+        "kesehatan"
+      ],
+      "jenis_kerja": [
+        "lainnya"
+      ],
+      "wilayah": [
+        "seluruh"
+      ]
+    },
+    {
+      "id": "hermina-ahli-gizi",
+      "perusahaan": "RS Hermina",
+      "program": "Ahli Gizi",
+      "jalur": [],
+      "kategori": "Kesehatan",
+      "lokasi": "Cabang RS Hermina (lokasi ga tertulis di daftar)",
+      "untuk": "S1 Gizi, pengalaman 0 tahun",
+      "syarat": [
+        "Pendidikan S1",
+        "Pengalaman 0 tahun (tertulis di daftar)"
+      ],
+      "dibuka": null,
+      "deadline": null,
+      "catatan": "Penuh waktu. Kebaca dari daftar lowongan kategori Pelayanan Medis, detail dan lokasi cek di halaman.",
+      "link": "https://www.herminahospitals.com/id/careers",
+      "status": "terverifikasi",
+      "dicek": "Situs karier resmi RS Hermina, 13 Des 2026",
+      "fresh_grad": true,
+      "sumber": "Situs karier resmi RS Hermina",
+      "tipe": "penuh waktu",
+      "bidang": [
+        "kesehatan"
+      ],
+      "jenis_kerja": [
+        "lainnya"
+      ],
+      "wilayah": [
+        "seluruh"
+      ]
+    },
+    {
+      "id": "hermina-staf-piutang",
+      "perusahaan": "RS Hermina",
+      "program": "Staf Piutang (Keuangan)",
+      "jalur": [],
+      "kategori": "Kesehatan",
+      "lokasi": "Cabang RS Hermina (lokasi ga tertulis di daftar)",
+      "untuk": "S1, pengalaman 0 tahun",
+      "syarat": [
+        "Pendidikan S1",
+        "Pengalaman 0 tahun (tertulis di daftar)"
+      ],
+      "dibuka": null,
+      "deadline": "2026-12-30",
+      "catatan": "Penuh waktu. Posisi keuangan rumah sakit, kebaca dari daftar lowongan. Detail jurusan dan lokasi cek di halaman.",
+      "link": "https://www.herminahospitals.com/id/careers",
+      "status": "terverifikasi",
+      "dicek": "Situs karier resmi RS Hermina, 13 Des 2026",
+      "fresh_grad": true,
+      "sumber": "Situs karier resmi RS Hermina",
+      "tipe": "penuh waktu",
+      "bidang": [
+        "akuntansi"
+      ],
+      "jenis_kerja": [
+        "admin"
+      ],
+      "wilayah": [
+        "seluruh"
+      ]
+    },
+    {
+      "id": "hermina-radiografer",
+      "perusahaan": "RS Hermina",
+      "program": "Radiografer",
+      "jalur": [],
+      "kategori": "Kesehatan",
+      "lokasi": "Cabang RS Hermina (lokasi ga tertulis di daftar)",
+      "untuk": "D3 Radiologi, pengalaman 0 tahun",
+      "syarat": [
+        "Pendidikan D3",
+        "Pengalaman 0 tahun (tertulis di daftar)"
+      ],
+      "dibuka": null,
+      "deadline": "2027-01-31",
+      "catatan": "Penuh waktu. Kebaca dari daftar lowongan kategori Penunjang Medis, detail dan lokasi cek di halaman.",
+      "link": "https://www.herminahospitals.com/id/careers",
+      "status": "terverifikasi",
+      "dicek": "Situs karier resmi RS Hermina, 13 Des 2026",
+      "fresh_grad": true,
+      "sumber": "Situs karier resmi RS Hermina",
+      "tipe": "penuh waktu",
+      "bidang": [
+        "kesehatan"
+      ],
+      "jenis_kerja": [
+        "lainnya"
+      ],
+      "wilayah": [
+        "seluruh"
+      ]
+    },
+    {
+      "id": "hermina-pasteur-terapi-wicara-okupasi",
+      "perusahaan": "RS Hermina Pasteur",
+      "program": "Terapis Wicara dan Okupasi Terapis",
+      "jalur": [],
+      "kategori": "Kesehatan",
+      "lokasi": "RS Hermina Pasteur, Bandung",
+      "untuk": "D3 Terapi Wicara atau Okupasi Terapi, pengalaman 0 tahun",
+      "syarat": [
+        "Pendidikan D3",
+        "Pengalaman 0 tahun (tertulis di daftar)",
+        "Dua posisi terpisah: terapis wicara dan okupasi terapis"
+      ],
+      "dibuka": null,
+      "deadline": "2026-12-31",
+      "catatan": "Penuh waktu. Kebaca dari daftar lowongan kategori Pelayanan Medis, detail cek di halaman.",
+      "link": "https://www.herminahospitals.com/id/careers",
+      "status": "terverifikasi",
+      "dicek": "Situs karier resmi RS Hermina, 13 Des 2026",
+      "fresh_grad": true,
+      "sumber": "Situs karier resmi RS Hermina",
+      "tipe": "penuh waktu",
+      "bidang": [
+        "kesehatan"
+      ],
+      "jenis_kerja": [
+        "lainnya"
+      ],
+      "wilayah": [
+        "jabar"
+      ]
+    },
+    {
+      "id": "cipta-karya-solusindo-hrd-staff",
+      "perusahaan": "PT Cipta Karya Solusindo",
+      "program": "HRD Staff",
+      "jalur": [],
+      "kategori": "Jasa",
+      "lokasi": "Tangerang Selatan, Banten",
+      "untuk": "D3/S1, diutamakan Psikologi, MSDM, Administrasi, fresh graduate dipersilakan",
+      "syarat": [
+        "Minimal D3/S1, diutamakan Psikologi, Manajemen SDM, Administrasi, atau terkait",
+        "Fresh graduate dipersilakan, pengalaman 1-2 tahun di HR jadi nilai tambah",
+        "Microsoft Office/Google Workspace, terutama Excel"
+      ],
+      "dibuka": null,
+      "deadline": null,
+      "catatan": "Penuh waktu. Gaji Rp5,5-7 juta per bulan (tertulis di JobStreet). Administrasi karyawan, absensi dan cuti, bantu rekrutmen dan onboarding, rekap laporan HR.",
+      "link": "https://id.jobstreet.com/id/job/96295420",
+      "status": "perlu dicek",
+      "dicek": "JobStreet, 13 Des 2026",
+      "fresh_grad": true,
+      "sumber": "JobStreet",
+      "tipe": "penuh waktu",
+      "bidang": [
+        "sosial"
+      ],
+      "jenis_kerja": [
+        "admin"
+      ],
+      "wilayah": [
+        "jabodetabek"
+      ]
+    },
+    {
+      "id": "kahatex-graphic-design-intern",
+      "perusahaan": "PT Kahatex (GRU Wear)",
+      "program": "Graphic Design Intern - Content Support",
+      "jalur": [],
+      "kategori": "Tekstil dan fashion",
+      "lokasi": "Rancaekek, Jawa Barat",
+      "untuk": "Mahasiswa tingkat akhir atau fresh graduate Desain Grafis/DKV",
+      "syarat": [
+        "Mahasiswa tingkat akhir atau fresh graduate Graphic Design, DKV, atau terkait",
+        "Adobe Illustrator dan Photoshop",
+        "After Effects, CapCut, atau Premiere nilai plus",
+        "WFO Senin-Jumat"
+      ],
+      "dibuka": null,
+      "deadline": null,
+      "catatan": "Magang. Desain konten IG dan TikTok, materi kampanye, motion graphic sederhana, bantu shooting konten fashion. Daftar lewat LinkedIn.",
+      "link": "https://www.linkedin.com/jobs/view/design-graphic-intern-content-support-at-pt-kahatex-rancaekek-4499084575",
+      "status": "perlu dicek",
+      "dicek": "LinkedIn, 13 Des 2026",
+      "fresh_grad": true,
+      "sumber": "LinkedIn",
+      "tipe": "magang",
+      "bidang": [
+        "komunikasi"
+      ],
+      "jenis_kerja": [
+        "lainnya"
+      ],
+      "wilayah": [
+        "jabar"
+      ]
+    },
+    {
+      "id": "campbell-graphic-designer-intern",
+      "perusahaan": "CAMPBELL",
+      "program": "Graphic Designer Intern",
+      "jalur": [],
+      "kategori": "Fashion (alas kaki)",
+      "lokasi": "Surabaya, Jawa Timur",
+      "untuk": "Mahasiswa tingkat akhir atau lulusan DKV/Desain",
+      "syarat": [
+        "Mahasiswa tingkat akhir atau lulusan Visual Communication Design, Design, atau setara",
+        "Adobe Creative Suite, prinsip desain, tipografi, warna",
+        "Figma dan video editing nilai plus, portofolio diutamakan"
+      ],
+      "dibuka": null,
+      "deadline": null,
+      "catatan": "Magang. Bikin aset visual, konten sosmed dan e-commerce, rapikan template dan brand guideline. Daftar lewat LinkedIn.",
+      "link": "https://www.linkedin.com/jobs/view/graphic-designer-intern-at-campbell-4500505452",
+      "status": "perlu dicek",
+      "dicek": "LinkedIn, 13 Des 2026",
+      "fresh_grad": true,
+      "sumber": "LinkedIn",
+      "tipe": "magang",
+      "bidang": [
+        "komunikasi"
+      ],
+      "jenis_kerja": [
+        "lainnya"
+      ],
+      "wilayah": [
+        "jatim"
+      ]
     }
   ]
 }
