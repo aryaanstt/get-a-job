@@ -1,5 +1,5 @@
 {
-  "diperbarui": "2026-12-14",
+  "diperbarui": "2026-12-15",
   "loker": [
     {
       "id": "bca-mt-2026-b2",
@@ -30207,6 +30207,617 @@
       ],
       "wilayah": [
         "jabodetabek"
+      ]
+    },
+    {
+      "id": "ruangguru-part-time-pengajar-bahasa-inggris",
+      "perusahaan": "Ruangguru",
+      "program": "Part Time Pengajar Bahasa Inggris",
+      "jalur": [],
+      "kategori": "Pendidikan",
+      "lokasi": "12 kota: Aceh Besar, Balikpapan, Banjarmasin, Bekasi, Cirebon, Gunung Kidul dan lainnya",
+      "untuk": "Lulusan S1 atau sedang berkuliah (minimal semester 5) dengan jurusan sesuai",
+      "syarat": [
+        "Lulusan S1 atau sedang berkuliah (minimal semester 5) dengan jurusan sesuai",
+        "Memiliki pengalaman mengajar berbagai jenjang usia (anak-anak hingga remaja) menjadi nilai tambah",
+        "Senang berinisiatif dan mencoba hal baru dalam mengajar",
+        "Bersedia mengajar di cabang Ruangguru sekitar cabang yang dipilih"
+      ],
+      "dibuka": "2026-12-14",
+      "deadline": "2027-12-11",
+      "catatan": "Paruh waktu atau freelance. Ditandai terbuka buat fresh graduate di Kalibrr. Dibuka di 12 lokasi. Cari kota kamu di halaman perusahaan, tenggat tiap kota bisa beda. Daftar lewat Kalibrr.",
+      "link": "https://www.kalibrr.com/id-ID/c/ruangguru/jobs",
+      "status": "perlu dicek",
+      "dicek": "Kalibrr, 15 Des 2026",
+      "fresh_grad": true,
+      "sumber": "Kalibrr",
+      "tipe": "paruh waktu",
+      "bidang": [],
+      "jenis_kerja": [
+        "teknik"
+      ],
+      "wilayah": [
+        "jabar",
+        "jabodetabek",
+        "kalimantan",
+        "seluruh",
+        "sumatera"
+      ]
+    },
+    {
+      "id": "redwoods-digital-finance-accounting-intern-at-redwoods-digit",
+      "perusahaan": "Redwoods Digital",
+      "program": "Finance & Accounting Intern at Redwoods Digital Growth Group",
+      "jalur": [],
+      "kategori": "Lainnya",
+      "lokasi": "Tangerang Selatan",
+      "untuk": "Lulusan D3/S1, cek syarat lengkap di halaman aslinya",
+      "syarat": [
+        "Final-year student or fresh graduate majoring in Accounting, Finance, or a related field.",
+        "Basic understanding of accounting principles and financial administration.",
+        "Familiar with Microsoft Excel or Google Sheets.",
+        "Detail-oriented, organized, and responsible.",
+        "Good analytical and numerical skills."
+      ],
+      "dibuka": "2026-12-14",
+      "deadline": null,
+      "catatan": "Magang. Dealls ga nyantumin tanggal tutup. Daftar lewat Dealls.",
+      "link": "https://dealls.com/loker/finance-and-accounting-intern-at~redwoods-digital",
+      "status": "perlu dicek",
+      "dicek": "Dealls, 15 Des 2026",
+      "fresh_grad": true,
+      "sumber": "Dealls",
+      "tipe": "magang",
+      "bidang": [],
+      "jenis_kerja": [
+        "sales"
+      ],
+      "wilayah": [
+        "jabodetabek"
+      ]
+    },
+    {
+      "id": "menjangan-sakti-ai-agent-developer-data-analyst",
+      "perusahaan": "PT Menjangan Sakti",
+      "program": "AI Agent Developer & Data Analyst",
+      "jalur": [],
+      "kategori": "Teknologi",
+      "lokasi": "Jakarta Timur",
+      "untuk": "Lulusan S1 Ilmu Komputer, TI, Sistem Informasi, Data Science, Statistika, Matematika, atau terkait",
+      "syarat": [
+        "S1 Computer Science, IT, Sistem Informasi, Data Science, Statistika, Matematika, atau terkait",
+        "Paham GenAI/LLM dan agentic workflow (LangChain, n8n, atau sejenis)",
+        "Bisa integrasi API dan database",
+        "Excel dan SQL, Power BI atau Tableau",
+        "Punya portofolio proyek AI Agent"
+      ],
+      "dibuka": "2026-12-14",
+      "deadline": null,
+      "catatan": "Penuh waktu. Iklan ga nyebut angka tahun pengalaman, tapi minta portofolio proyek AI Agent. Tayang 14 Des 2026 di JobStreet. Gaji dan tenggat ga tertulis.",
+      "link": "https://id.jobstreet.com/id/job/96462983",
+      "status": "perlu dicek",
+      "dicek": "JobStreet, 15 Des 2026",
+      "fresh_grad": false,
+      "sumber": "JobStreet",
+      "tipe": "penuh waktu",
+      "bidang": [
+        "it",
+        "data",
+        "sains"
+      ],
+      "jenis_kerja": [
+        "analis",
+        "teknik"
+      ],
+      "wilayah": [
+        "jabodetabek"
+      ]
+    },
+    {
+      "id": "mitra-rubber-industries-sales-data-analyst",
+      "perusahaan": "PT Mitra Rubber Industries",
+      "program": "Sales Data Analyst",
+      "jalur": [],
+      "kategori": "Distribusi (karet dan ban)",
+      "lokasi": "Kelapa Gading, Jakarta Utara",
+      "untuk": "Lulusan D3/S1 Administrasi, Manajemen, Statistika, atau sederajat",
+      "syarat": [
+        "Minimal D3/S1 Administrasi, Manajemen, Statistika, atau sederajat",
+        "Mahir Excel (wajib)",
+        "Pengalaman admin support di distributor cuma nilai tambah"
+      ],
+      "dibuka": null,
+      "deadline": null,
+      "catatan": "Penuh waktu. Review program/promo cabang, bikin report dan dashboard kontrol rutin. Gaji Rp6-8 juta per bulan. Tayang sekitar 9 Des 2026 di JobStreet. Tenggat ga tertulis.",
+      "link": "https://id.jobstreet.com/id/job/96353590",
+      "status": "perlu dicek",
+      "dicek": "JobStreet, 15 Des 2026",
+      "fresh_grad": true,
+      "sumber": "JobStreet",
+      "tipe": "penuh waktu",
+      "bidang": [
+        "data",
+        "bisnis"
+      ],
+      "jenis_kerja": [
+        "analis",
+        "sales"
+      ],
+      "wilayah": [
+        "jabodetabek"
+      ]
+    },
+    {
+      "id": "kao-indonesia-business-analyst-channel-marketing",
+      "perusahaan": "PT Kao Indonesia",
+      "program": "Business Analyst - Channel Marketing Development",
+      "jalur": [],
+      "kategori": "Barang konsumen (FMCG)",
+      "lokasi": "Jakarta Selatan",
+      "untuk": "Lulusan S1 Teknik atau Manajemen, fresh graduate dipersilakan",
+      "syarat": [
+        "S1 Engineering, Manajemen, atau setara",
+        "Fresh graduate dipersilakan, pengalaman 1 tahun lebih disukai",
+        "Bahasa Inggris dan Indonesia lancar",
+        "Bisa Word, Excel, PowerPoint",
+        "Bisa mengubah data jadi insight"
+      ],
+      "dibuka": null,
+      "deadline": null,
+      "catatan": "Penuh waktu. Peran di iklan tertulis Trade Marketing Executive, jadi kerjanya lebih ke trade marketing. Tayang sekitar 12 Des 2026 di JobStreet. Gaji dan tenggat ga tertulis.",
+      "link": "https://id.jobstreet.com/id/job/96219724",
+      "status": "perlu dicek",
+      "dicek": "JobStreet, 15 Des 2026",
+      "fresh_grad": true,
+      "sumber": "JobStreet",
+      "tipe": "penuh waktu",
+      "bidang": [
+        "teknik",
+        "bisnis"
+      ],
+      "jenis_kerja": [
+        "analis",
+        "sales"
+      ],
+      "wilayah": [
+        "jabodetabek"
+      ]
+    },
+    {
+      "id": "gits-indonesia-technical-implementor-jateng",
+      "perusahaan": "PT GITS Indonesia",
+      "program": "Technical Implementor (Fresh Graduate)",
+      "jalur": [],
+      "kategori": "Teknologi (software distribusi)",
+      "lokasi": "Jawa Tengah (onsite di distributor/depo)",
+      "untuk": "Lulusan D3/S1 IT atau terkait, fresh graduate",
+      "syarat": [
+        "D3/S1 IT atau terkait",
+        "Terbuka buat fresh graduate dan junior 1-2 tahun",
+        "Minat implementasi DMS/SFA",
+        "Paham dasar testing, troubleshooting, atau pengelolaan data",
+        "Bersedia kerja di lokasi distributor/depo"
+      ],
+      "dibuka": null,
+      "deadline": null,
+      "catatan": "Kontrak. Gaji Rp3-4 juta per bulan. Tayang sekitar 11 Des 2026 di JobStreet. Tenggat ga tertulis.",
+      "link": "https://id.jobstreet.com/id/job/96397593",
+      "status": "perlu dicek",
+      "dicek": "JobStreet, 15 Des 2026",
+      "fresh_grad": true,
+      "sumber": "JobStreet",
+      "tipe": "kontrak",
+      "bidang": [
+        "it"
+      ],
+      "jenis_kerja": [
+        "teknik"
+      ],
+      "wilayah": [
+        "jateng"
+      ]
+    },
+    {
+      "id": "kreasi-semesta-mega-it-programmer-junior-bogor",
+      "perusahaan": "PT Kreasi Semesta Mega",
+      "program": "IT Programmer (Junior)",
+      "jalur": [],
+      "kategori": "Teknologi",
+      "lokasi": "Bogor, Jawa Barat",
+      "untuk": "Lulusan D3/S1 Teknik Informatika, Sistem Informasi, atau terkait",
+      "syarat": [
+        "D3/S1 Teknik Informatika, Sistem Informasi, atau terkait",
+        "Fresh graduate dipersilakan, maksimal 1-2 tahun pengalaman",
+        "Paham SQL",
+        "Familiar .NET (C#/ASP.NET)",
+        "Proyek kuliah .NET dan SQL nilai plus"
+      ],
+      "dibuka": null,
+      "deadline": null,
+      "catatan": "Penuh waktu. Tayang sekitar 9 Des 2026 di JobStreet. Gaji dan tenggat ga tertulis.",
+      "link": "https://id.jobstreet.com/id/job/96356387",
+      "status": "perlu dicek",
+      "dicek": "JobStreet, 15 Des 2026",
+      "fresh_grad": true,
+      "sumber": "JobStreet",
+      "tipe": "penuh waktu",
+      "bidang": [
+        "it"
+      ],
+      "jenis_kerja": [
+        "teknik"
+      ],
+      "wilayah": [
+        "jabodetabek",
+        "jabar"
+      ]
+    },
+    {
+      "id": "asuransi-sinar-mas-apoteker-jakarta",
+      "perusahaan": "PT Asuransi Sinar Mas",
+      "program": "Apoteker",
+      "jalur": [],
+      "kategori": "Asuransi",
+      "lokasi": "Jakarta Pusat",
+      "untuk": "Lulusan Profesi Apoteker, fresh graduate dipersilakan",
+      "syarat": [
+        "Pendidikan Profesi Apoteker",
+        "STRA/SIP berlaku",
+        "Domisili Jabodetabek diutamakan",
+        "Paham pengelolaan, penyimpanan, distribusi obat dan regulasi kefarmasian",
+        "Fresh graduate dipersilakan, pengalaman jadi nilai tambah"
+      ],
+      "dibuka": null,
+      "deadline": null,
+      "catatan": "Penuh waktu. Iklan menyatakan seleksi tanpa biaya. Tayang sekitar 4 Des 2026 di JobStreet. Gaji dan tenggat ga tertulis.",
+      "link": "https://id.jobstreet.com/id/job/96267668",
+      "status": "perlu dicek",
+      "dicek": "JobStreet, 15 Des 2026",
+      "fresh_grad": true,
+      "sumber": "JobStreet",
+      "tipe": "penuh waktu",
+      "bidang": [
+        "kesehatan"
+      ],
+      "jenis_kerja": [
+        "lainnya"
+      ],
+      "wilayah": [
+        "jabodetabek"
+      ]
+    },
+    {
+      "id": "rspi-puri-indah-perawat-umum",
+      "perusahaan": "RS Pondok Indah Group (PT Binara Guna Mediktama)",
+      "program": "Perawat Umum - RSPI Puri Indah",
+      "jalur": [],
+      "kategori": "Rumah sakit",
+      "lokasi": "Jakarta Barat",
+      "untuk": "Lulusan Profesi Ners, fresh graduate atau berpengalaman",
+      "syarat": [
+        "Profesi Ners, IPK minimal 3,00",
+        "STR aktif",
+        "Bisa bahasa Inggris dan komputer",
+        "Bersedia ikut rekrutmen offline di Jakarta",
+        "Fresh graduate atau berpengalaman"
+      ],
+      "dibuka": null,
+      "deadline": null,
+      "catatan": "Kontrak. Tayang sekitar 2 Des 2026 di JobStreet. Gaji dan tenggat ga tertulis.",
+      "link": "https://id.jobstreet.com/id/job/96215431",
+      "status": "perlu dicek",
+      "dicek": "JobStreet, 15 Des 2026",
+      "fresh_grad": true,
+      "sumber": "JobStreet",
+      "tipe": "kontrak",
+      "bidang": [
+        "kesehatan"
+      ],
+      "jenis_kerja": [
+        "lainnya"
+      ],
+      "wilayah": [
+        "jabodetabek"
+      ]
+    },
+    {
+      "id": "siloam-nurse-emergency-tangerang",
+      "perusahaan": "Siloam Hospitals Group",
+      "program": "Nurse (Emergency)",
+      "jalur": [],
+      "kategori": "Rumah sakit",
+      "lokasi": "Tangerang, Banten",
+      "untuk": "Lulusan S1 Keperawatan",
+      "syarat": [
+        "S1 Keperawatan"
+      ],
+      "dibuka": null,
+      "deadline": null,
+      "catatan": "Penuh waktu. Iklan ga nyebut syarat pengalaman. Iklan menyatakan rekrutmen tanpa biaya. Tayang sekitar 11 Des 2026 di JobStreet. Gaji dan tenggat ga tertulis.",
+      "link": "https://id.jobstreet.com/id/job/96410812",
+      "status": "perlu dicek",
+      "dicek": "JobStreet, 15 Des 2026",
+      "fresh_grad": true,
+      "sumber": "JobStreet",
+      "tipe": "penuh waktu",
+      "bidang": [
+        "kesehatan"
+      ],
+      "jenis_kerja": [
+        "lainnya"
+      ],
+      "wilayah": [
+        "jabodetabek"
+      ]
+    },
+    {
+      "id": "radian-peninsula-ahli-gizi-admin-hse-balikpapan",
+      "perusahaan": "PT Radian Peninsula Indonesia",
+      "program": "Ahli Gizi & Admin HSE",
+      "jalur": [],
+      "kategori": "Katering industri",
+      "lokasi": "Balikpapan, Kalimantan Timur",
+      "untuk": "Lulusan D3/S1 Gizi",
+      "syarat": [
+        "D3 atau S1 Gizi",
+        "STR kalau dipersyaratkan",
+        "Paham perencanaan menu, perhitungan gizi, HACCP/GMP/SSOP",
+        "Bisa Excel",
+        "Pengalaman 1-2 tahun di katering/RS/industri makanan cuma nilai tambah"
+      ],
+      "dibuka": null,
+      "deadline": null,
+      "catatan": "Kontrak. Gaji Rp3,5-4,5 juta per bulan. Tayang sekitar 8 Des 2026 di JobStreet. Tenggat ga tertulis.",
+      "link": "https://id.jobstreet.com/id/job/96335529",
+      "status": "perlu dicek",
+      "dicek": "JobStreet, 15 Des 2026",
+      "fresh_grad": true,
+      "sumber": "JobStreet",
+      "tipe": "kontrak",
+      "bidang": [
+        "kesehatan"
+      ],
+      "jenis_kerja": [
+        "teknik",
+        "admin"
+      ],
+      "wilayah": [
+        "kalimantan"
+      ]
+    },
+    {
+      "id": "shape-up-indonesia-perawat-medan",
+      "perusahaan": "PT Shape-Up Indonesia",
+      "program": "Perawat",
+      "jalur": [],
+      "kategori": "Klinik",
+      "lokasi": "Medan, Sumatera Utara",
+      "untuk": "Lulusan D3 Keperawatan atau Profesi Ners, terbuka buat fresh graduate",
+      "syarat": [
+        "D3 Keperawatan atau Profesi Ners",
+        "STR aktif, lulus uji kompetensi, punya sertifikat kompetensi",
+        "Anggota PPNI",
+        "Iklan nulis minimal 1 tahun tapi juga terbuka buat fresh graduate",
+        "Bersedia shift dan ditempatkan di klinik Medan"
+      ],
+      "dibuka": null,
+      "deadline": null,
+      "catatan": "Penuh waktu. Tayang sekitar 30 Nov 2026 di JobStreet. Gaji dan tenggat ga tertulis.",
+      "link": "https://id.jobstreet.com/id/job/96463734",
+      "status": "perlu dicek",
+      "dicek": "JobStreet, 15 Des 2026",
+      "fresh_grad": true,
+      "sumber": "JobStreet",
+      "tipe": "penuh waktu",
+      "bidang": [
+        "kesehatan"
+      ],
+      "jenis_kerja": [
+        "lainnya"
+      ],
+      "wilayah": [
+        "sumatera"
+      ]
+    },
+    {
+      "id": "app-sinarmas-officer-recruitment-karawang",
+      "perusahaan": "Asia Pulp & Paper (APP)",
+      "program": "Officer, Recruitment",
+      "jalur": [],
+      "kategori": "Pulp dan kertas",
+      "lokasi": "Karawang Timur, Jawa Barat",
+      "untuk": "Fresh graduate S1 Psikologi",
+      "syarat": [
+        "S1 Psikologi",
+        "Fresh graduate dipersilakan, pengalaman magang rekrutmen nilai tambah",
+        "Paham rekrutmen end-to-end (sourcing, screening, interview, offering)",
+        "Bisa Excel",
+        "Siap ditempatkan di Karawang Timur"
+      ],
+      "dibuka": null,
+      "deadline": null,
+      "catatan": "Penuh waktu. Tayang sekitar 12 Des 2026 di JobStreet. Gaji dan tenggat ga tertulis.",
+      "link": "https://id.jobstreet.com/id/job/96426244",
+      "status": "perlu dicek",
+      "dicek": "JobStreet, 15 Des 2026",
+      "fresh_grad": true,
+      "sumber": "JobStreet",
+      "tipe": "penuh waktu",
+      "bidang": [
+        "sosial"
+      ],
+      "jenis_kerja": [
+        "admin"
+      ],
+      "wilayah": [
+        "jabar"
+      ]
+    },
+    {
+      "id": "giandhi-dunia-rekreasi-graphic-designer-scbd",
+      "perusahaan": "PT Giandhi Dunia Rekreasi",
+      "program": "Graphic Designer",
+      "jalur": [],
+      "kategori": "Hiburan dan rekreasi",
+      "lokasi": "SCBD, Jakarta Selatan (WFO)",
+      "untuk": "Fresh graduate D3/S1 Desain Grafis, DKV, atau terkait",
+      "syarat": [
+        "D3/S1 Desain Grafis, DKV, atau terkait",
+        "Fresh graduate dipersilakan",
+        "Mahir Photoshop, Illustrator, Canva",
+        "Portofolio diutamakan",
+        "Full WFO"
+      ],
+      "dibuka": "2026-12-14",
+      "deadline": null,
+      "catatan": "Kontrak. Tayang 14 Des 2026 di JobStreet. Gaji dan tenggat ga tertulis.",
+      "link": "https://id.jobstreet.com/id/job/96446367",
+      "status": "perlu dicek",
+      "dicek": "JobStreet, 15 Des 2026",
+      "fresh_grad": true,
+      "sumber": "JobStreet",
+      "tipe": "kontrak",
+      "bidang": [
+        "komunikasi"
+      ],
+      "jenis_kerja": [
+        "lainnya"
+      ],
+      "wilayah": [
+        "jabodetabek"
+      ]
+    },
+    {
+      "id": "sekolah-tumbuh-edukator-sd-kelas-internasional",
+      "perusahaan": "Sekolah Tumbuh",
+      "program": "Edukator Kelas SD - Kelas Internasional",
+      "jalur": [],
+      "kategori": "Pendidikan (sekolah)",
+      "lokasi": "Sewon, DI Yogyakarta",
+      "untuk": "Lulusan S1 PGSD atau Pendidikan Bahasa Inggris, terbuka buat fresh graduate",
+      "syarat": [
+        "S1 PGSD atau Pendidikan Bahasa Inggris",
+        "Terbuka buat fresh graduate",
+        "Bahasa Inggris aktif dengan sertifikat TOEFL atau sejenis",
+        "Wawasan pendidikan inklusif",
+        "Bersedia kontrak 3 bulan"
+      ],
+      "dibuka": null,
+      "deadline": null,
+      "catatan": "Kontrak 3 bulan. Tayang sekitar 10 Des 2026 di JobStreet. Gaji dan tenggat ga tertulis.",
+      "link": "https://id.jobstreet.com/id/job/96415800",
+      "status": "perlu dicek",
+      "dicek": "JobStreet, 15 Des 2026",
+      "fresh_grad": true,
+      "sumber": "JobStreet",
+      "tipe": "kontrak",
+      "bidang": [
+        "sosial"
+      ],
+      "jenis_kerja": [
+        "lainnya"
+      ],
+      "wilayah": [
+        "jateng"
+      ]
+    },
+    {
+      "id": "lofty-graphic-design-jakarta-barat",
+      "perusahaan": "Lofty",
+      "program": "Graphic Design",
+      "jalur": [],
+      "kategori": "E-commerce",
+      "lokasi": "Jakarta Barat",
+      "untuk": "Lulusan D3/S1 DKV, Multimedia, atau relevan",
+      "syarat": [
+        "Minimal D3/S1 DKV, Multimedia, atau relevan",
+        "Portofolio desain grafis dan motion graphics",
+        "Adobe Photoshop, Illustrator, Premiere, After Effects",
+        "Bisa pakai Generative AI"
+      ],
+      "dibuka": null,
+      "deadline": null,
+      "catatan": "Penuh waktu. Iklan ga nyebut angka tahun pengalaman. Gaji Rp5-6 juta per bulan. Tayang sekitar 9 Des 2026 di JobStreet. Tenggat ga tertulis.",
+      "link": "https://id.jobstreet.com/id/job/96359373",
+      "status": "perlu dicek",
+      "dicek": "JobStreet, 15 Des 2026",
+      "fresh_grad": false,
+      "sumber": "JobStreet",
+      "tipe": "penuh waktu",
+      "bidang": [
+        "komunikasi"
+      ],
+      "jenis_kerja": [
+        "lainnya"
+      ],
+      "wilayah": [
+        "jabodetabek"
+      ]
+    },
+    {
+      "id": "mahija-parahita-nusantara-graphic-design-intern",
+      "perusahaan": "Mahija Parahita Nusantara",
+      "program": "Graphic Design Intern",
+      "jalur": [],
+      "kategori": "Organisasi nirlaba",
+      "lokasi": "Cilandak, Jakarta (hibrid)",
+      "untuk": "Mahasiswa tingkat akhir atau fresh graduate, semua jurusan",
+      "syarat": [
+        "Mahasiswa tingkat akhir, fresh graduate dipersilakan",
+        "Bisa Canva, Illustrator, atau Photoshop",
+        "Pengalaman dasar desain digital (poster/media sosial)",
+        "Komit 6 bulan full-time"
+      ],
+      "dibuka": "2026-12-14",
+      "deadline": null,
+      "catatan": "Magang, hibrid. Tayang 14 Des 2026 di LinkedIn. Uang saku dan tenggat ga tertulis.",
+      "link": "https://www.linkedin.com/jobs/view/graphic-design-intern-at-mahija-parahita-nusantara-4500964713",
+      "status": "perlu dicek",
+      "dicek": "LinkedIn, 15 Des 2026",
+      "fresh_grad": true,
+      "sumber": "LinkedIn",
+      "tipe": "magang",
+      "bidang": [
+        "semua"
+      ],
+      "jenis_kerja": [
+        "lainnya"
+      ],
+      "wilayah": [
+        "jabodetabek"
+      ]
+    },
+    {
+      "id": "psikolab-asisten-psikolog-jatim",
+      "perusahaan": "PT DSPEC Klinik Medika (Psikolab)",
+      "program": "Asisten Psikolog",
+      "jalur": [],
+      "kategori": "Layanan psikologi",
+      "lokasi": "Jawa Timur (listing Surabaya)",
+      "untuk": "Lulusan S1 Psikologi, pengalaman kurang dari 1 tahun",
+      "syarat": [
+        "Minimal S1 Psikologi atau terkait asesmen psikologi",
+        "Pengalaman kurang dari 1 tahun",
+        "Usia 21-30 tahun",
+        "Bantu tes psikologi, skoring, dan laporan asesmen"
+      ],
+      "dibuka": null,
+      "deadline": null,
+      "catatan": "Penuh waktu. Gaji Rp2,5-3 juta per bulan. Tenggat ga tertulis.",
+      "link": "https://glints.com/id/opportunities/jobs/asisten-psikolog/23446256-8a1b-4f00-8956-e98af74256c8",
+      "status": "perlu dicek",
+      "dicek": "Glints, 15 Des 2026",
+      "fresh_grad": true,
+      "sumber": "Glints",
+      "tipe": "penuh waktu",
+      "bidang": [
+        "sosial"
+      ],
+      "jenis_kerja": [
+        "lainnya"
+      ],
+      "wilayah": [
+        "jatim"
       ]
     }
   ]
