@@ -1,5 +1,5 @@
 {
-  "diperbarui": "2026-12-15",
+  "diperbarui": "2026-12-16",
   "loker": [
     {
       "id": "bca-mt-2026-b2",
@@ -32637,6 +32637,424 @@
       ],
       "wilayah": [
         "seluruh"
+      ]
+    },
+    {
+      "id": "mattel-industrial-engineer-cikarang",
+      "perusahaan": "PT Mattel Indonesia (Mattel Asia Pacific)",
+      "program": "Industrial Engineer",
+      "jalur": [],
+      "kategori": "Manufaktur mainan",
+      "lokasi": "Cikarang, Bekasi, Jawa Barat",
+      "untuk": "Fresh graduate S1 Teknik, diutamakan Teknik Industri",
+      "syarat": [
+        "S1 Teknik, diutamakan Teknik Industri",
+        "Fresh graduate dipersilakan",
+        "Paham time study, MTM, line balancing, process flow",
+        "Bisa gambar teknik dan AutoCAD, Microsoft Office",
+        "Analitis, komunikatif, bisa kerja tim"
+      ],
+      "dibuka": "2026-12-14",
+      "deadline": null,
+      "catatan": "Penuh waktu. Susun metode kerja, layout lini, dan tooling, dukung produk baru, analisis efisiensi dan yield. Tayang 14 Des 2026. Gaji dan tenggat ga tertulis.",
+      "link": "https://id.linkedin.com/jobs/view/industrial-engineer-at-mattel-asia-pacific-4459685026",
+      "status": "perlu dicek",
+      "dicek": "LinkedIn, 16 Des 2026",
+      "fresh_grad": true,
+      "sumber": "LinkedIn",
+      "tipe": "penuh waktu",
+      "bidang": [
+        "teknik"
+      ],
+      "jenis_kerja": [
+        "teknik"
+      ],
+      "wilayah": [
+        "jabodetabek",
+        "jabar"
+      ]
+    },
+    {
+      "id": "zeesindo-mechanical-maintenance-engineer",
+      "perusahaan": "PT Zeesindo Internasional",
+      "program": "Mechanical Maintenance Engineer",
+      "jalur": [],
+      "kategori": "Manufaktur bedding",
+      "lokasi": "Tangerang, Banten",
+      "untuk": "Lulusan D3/S1 Teknik Mesin atau teknik terkait",
+      "syarat": [
+        "D3/S1 Teknik Mesin atau bidang teknik terkait diutamakan",
+        "Bisa perawatan dan perbaikan mesin, preventive maintenance",
+        "Pernah kerja listrik dan sipil sederhana",
+        "Pengalaman di manufaktur jadi nilai tambah",
+        "Bersedia kerja shift atau akhir pekan"
+      ],
+      "dibuka": "2026-12-15",
+      "deadline": null,
+      "catatan": "Penuh waktu, on-site. Lama pengalaman ga disebut angka tahunnya, cek dulu di iklannya. Tayang 15 Des 2026. Gaji dan tenggat ga tertulis.",
+      "link": "https://id.linkedin.com/jobs/view/mechanical-maintenance-engineer-at-pt-zeesindo-internasional-4499790958",
+      "status": "perlu dicek",
+      "dicek": "LinkedIn, 16 Des 2026",
+      "fresh_grad": false,
+      "sumber": "LinkedIn",
+      "tipe": "penuh waktu",
+      "bidang": [
+        "teknik"
+      ],
+      "jenis_kerja": [
+        "teknik"
+      ],
+      "wilayah": [
+        "jabodetabek"
+      ]
+    },
+    {
+      "id": "organon-engineering-intern-lcm-pasuruan",
+      "perusahaan": "Organon Indonesia",
+      "program": "Engineering Intern - Life Cycle Management",
+      "jalur": [],
+      "kategori": "Farmasi",
+      "lokasi": "Pasuruan, Jawa Timur",
+      "untuk": "Mahasiswa tingkat akhir atau lulusan S1 Teknik Mesin, Elektro, Industri, Mekatronika, Instrumentasi",
+      "syarat": [
+        "Mahasiswa tingkat akhir (diutamakan) atau lulusan S1 Teknik Mesin, Elektro, Industri, Mekatronika, Instrumentasi, atau teknik terkait",
+        "Paham peralatan dan konsep maintenance",
+        "Mahir Excel (pivot, lookup, analisis data dasar)",
+        "Power BI jadi nilai tambah"
+      ],
+      "dibuka": "2026-12-09",
+      "deadline": null,
+      "catatan": "Magang 6 bulan di departemen Engineering. Rapikan data aset, analisis downtime, laporan dan dashboard umur aset. Tayang 9 Des 2026, cek masih buka. Gaji dan tenggat ga tertulis.",
+      "link": "https://id.linkedin.com/jobs/view/engineering-intern-life-cycle-management-lcm-at-organon-4500257494",
+      "status": "perlu dicek",
+      "dicek": "LinkedIn, 16 Des 2026",
+      "fresh_grad": true,
+      "sumber": "LinkedIn",
+      "tipe": "magang",
+      "bidang": [
+        "teknik"
+      ],
+      "jenis_kerja": [
+        "teknik"
+      ],
+      "wilayah": [
+        "jatim"
+      ]
+    },
+    {
+      "id": "utpe-design-engineer",
+      "perusahaan": "United Tractors Pandu Engineering (Grup Astra)",
+      "program": "Design Engineer",
+      "jalur": [],
+      "kategori": "Manufaktur alat berat",
+      "lokasi": "Indonesia (lokasi ga tertulis di detail)",
+      "untuk": "Lulusan baru S1 Teknik Mesin",
+      "syarat": [
+        "Minimal S1 Teknik Mesin",
+        "Bisa software desain 3D, diutamakan SolidWorks",
+        "FEA jadi nilai tambah",
+        "Komunikatif, cepat belajar, teliti"
+      ],
+      "dibuka": null,
+      "deadline": "2026-12-31",
+      "catatan": "Penuh waktu, jenjang Lulusan Baru di portal Astra. Desain produk mekanikal, gambar teknik, evaluasi desain. Gaji ga tertulis.",
+      "link": "https://career.astra.co.id/lowongan/lowongan-detail-page/15204/Design%20Engineer%20-%20UTPE",
+      "status": "terverifikasi",
+      "dicek": "Astra Career, 16 Des 2026",
+      "fresh_grad": true,
+      "sumber": "Astra Career",
+      "tipe": "penuh waktu",
+      "bidang": [
+        "teknik"
+      ],
+      "jenis_kerja": [
+        "teknik"
+      ],
+      "wilayah": [
+        "seluruh"
+      ]
+    },
+    {
+      "id": "utpe-structure-material-engineer",
+      "perusahaan": "United Tractors Pandu Engineering (Grup Astra)",
+      "program": "Structure & Material Engineer",
+      "jalur": [],
+      "kategori": "Manufaktur alat berat",
+      "lokasi": "Indonesia (lokasi ga tertulis di detail)",
+      "untuk": "Lulusan baru S1 Teknik Mesin",
+      "syarat": [
+        "Minimal S1 Teknik Mesin",
+        "Paham desain mekanikal, material, dan proses manufaktur",
+        "Bisa gambar teknik, perhitungan teknis, dan simulasi desain",
+        "Minat riset dan pengembangan"
+      ],
+      "dibuka": null,
+      "deadline": "2026-12-31",
+      "catatan": "Penuh waktu, jenjang Lulusan Baru di portal Astra. Analisis komponen dan material, simulasi dan pengujian, prototipe. Gaji ga tertulis.",
+      "link": "https://career.astra.co.id/lowongan/lowongan-detail-page/15209/Structure%20%26%20Material%20Engineer%20-%20UTPE",
+      "status": "terverifikasi",
+      "dicek": "Astra Career, 16 Des 2026",
+      "fresh_grad": true,
+      "sumber": "Astra Career",
+      "tipe": "penuh waktu",
+      "bidang": [
+        "teknik"
+      ],
+      "jenis_kerja": [
+        "teknik"
+      ],
+      "wilayah": [
+        "seluruh"
+      ]
+    },
+    {
+      "id": "hukumonline-learning-officer-project",
+      "perusahaan": "Hukumonline",
+      "program": "Learning Officer (Project Based)",
+      "jalur": [],
+      "kategori": "Media dan teknologi hukum",
+      "lokasi": "Jakarta Selatan",
+      "untuk": "Lulusan S1 Hukum",
+      "syarat": [
+        "Wajib S1 Hukum",
+        "Pengalaman menyelenggarakan pelatihan sertifikasi BNSP jadi nilai tambah, ga wajib",
+        "Komunikasi dan menulis baik dalam Bahasa Indonesia dan Inggris",
+        "Bisa presentasi, analitis, riset",
+        "Mahir MS Office dan aplikasi rapat online"
+      ],
+      "dibuka": null,
+      "deadline": null,
+      "catatan": "Penuh waktu berbasis proyek. Program pelatihan sertifikasi, kurikulum, perizinan lembaga pelatihan, laporan. Gaji, tanggal tayang, dan tenggat ga tertulis.",
+      "link": "https://www.hukumonline.com/karir/baca/lt6584f935da82c/learning-officer-project-based/",
+      "status": "terverifikasi",
+      "dicek": "Hukumonline Karir, 16 Des 2026",
+      "fresh_grad": true,
+      "sumber": "Hukumonline Karir",
+      "tipe": "kontrak",
+      "bidang": [
+        "hukum"
+      ],
+      "jenis_kerja": [
+        "admin"
+      ],
+      "wilayah": [
+        "jabodetabek"
+      ]
+    },
+    {
+      "id": "sukses-corp-corporate-legal",
+      "perusahaan": "PT Sukses Corp International",
+      "program": "Corporate Legal",
+      "jalur": [],
+      "kategori": "Holding",
+      "lokasi": "Jakarta",
+      "untuk": "Entry level, lulusan S1 Hukum",
+      "syarat": [
+        "Minimal S1 Hukum",
+        "Paham UU PT, tata kelola perusahaan, hukum komersial",
+        "Bisa legal drafting, negosiasi kontrak, dokumentasi korporasi",
+        "Familiar aksi korporasi dan due diligence",
+        "Mahir Microsoft Office, bersedia dinas luar kota"
+      ],
+      "dibuka": "2026-12-15",
+      "deadline": null,
+      "catatan": "Penuh waktu, level entry di LinkedIn, lama pengalaman ga disebut. Legal korporasi holding dan anak usaha, kontrak, due diligence. Tayang 15 Des 2026. Gaji dan tenggat ga tertulis.",
+      "link": "https://id.linkedin.com/jobs/view/corporate-legal-at-pt-sukses-corp-international-4501476019",
+      "status": "perlu dicek",
+      "dicek": "LinkedIn, 16 Des 2026",
+      "fresh_grad": true,
+      "sumber": "LinkedIn",
+      "tipe": "penuh waktu",
+      "bidang": [
+        "hukum"
+      ],
+      "jenis_kerja": [
+        "lainnya"
+      ],
+      "wilayah": [
+        "jabodetabek"
+      ]
+    },
+    {
+      "id": "gias-gnet-legal-staff",
+      "perusahaan": "PT Global Indonesia Asia Sejahtera (GNET)",
+      "program": "Legal Staff",
+      "jalur": [],
+      "kategori": "Distribusi bahan bangunan",
+      "lokasi": "Pademangan, Jakarta Utara",
+      "untuk": "Lulusan S1 Hukum, fresh graduate dengan pengalaman magang relevan diterima",
+      "syarat": [
+        "Minimal S1 Hukum",
+        "Fresh graduate dengan magang relevan dipersilakan",
+        "Komunikasi, negosiasi, analitis",
+        "Familiar PPJB, sewa, pembebasan lahan, perizinan",
+        "Bersedia dinas luar kota"
+      ],
+      "dibuka": "2026-12-15",
+      "deadline": null,
+      "catatan": "Penuh waktu di kantor pusat. Izin usaha, kontrak, legal proyek, sengketa. Tayang sekitar 15 Des 2026. Gaji dan tenggat ga tertulis.",
+      "link": "https://id.jobstreet.com/id/job/96461641",
+      "status": "perlu dicek",
+      "dicek": "JobStreet, 16 Des 2026",
+      "fresh_grad": true,
+      "sumber": "JobStreet",
+      "tipe": "penuh waktu",
+      "bidang": [
+        "hukum"
+      ],
+      "jenis_kerja": [
+        "lainnya"
+      ],
+      "wilayah": [
+        "jabodetabek"
+      ]
+    },
+    {
+      "id": "gamatechno-marketing-communications-intern",
+      "perusahaan": "PT Gamatechno Indonesia",
+      "program": "Marketing Communications Intern",
+      "jalur": [],
+      "kategori": "Teknologi informasi",
+      "lokasi": "Kalasan, Yogyakarta (hybrid)",
+      "untuk": "Mahasiswa tingkat akhir atau fresh graduate S1 Komunikasi, Marketing, PR, atau terkait",
+      "syarat": [
+        "Mahasiswa tingkat akhir S1 atau fresh graduate Komunikasi, Marketing, PR, atau terkait",
+        "Komunikasi tulis dan lisan kuat",
+        "Mahir MS Office atau Google Workspace",
+        "Canva/Adobe jadi nilai tambah",
+        "Komitmen magang minimal 4 bulan"
+      ],
+      "dibuka": "2026-12-15",
+      "deadline": null,
+      "catatan": "Magang berbayar, hybrid. Proyek marketing dan branding. Tayang 15 Des 2026. Nominal uang saku dan tenggat ga tertulis.",
+      "link": "https://id.linkedin.com/jobs/view/marketing-communications-intern-at-pt-gamatechno-indonesia-4501450673",
+      "status": "perlu dicek",
+      "dicek": "LinkedIn, 16 Des 2026",
+      "fresh_grad": true,
+      "sumber": "LinkedIn",
+      "tipe": "magang",
+      "bidang": [
+        "bisnis",
+        "komunikasi"
+      ],
+      "jenis_kerja": [
+        "lainnya"
+      ],
+      "wilayah": [
+        "jateng"
+      ]
+    },
+    {
+      "id": "mekari-social-media-intern",
+      "perusahaan": "Mekari",
+      "program": "Social Media Intern (Next Level Internship)",
+      "jalur": [],
+      "kategori": "Teknologi (SaaS)",
+      "lokasi": "Jakarta",
+      "untuk": "Mahasiswa atau lulusan maksimal 1 tahun",
+      "syarat": [
+        "Mahasiswa kampus di Indonesia, atau lulusan maksimal 1 tahun setelah lulus",
+        "Magang minimal 3 bulan"
+      ],
+      "dibuka": "2026-12-15",
+      "deadline": null,
+      "catatan": "Magang. Kelola jadwal posting dan kalender konten, pantau tren, balas komentar dan pesan. Jurusan ga dibatasi di teks yang kebaca. Tayang 15 Des 2026. Uang saku dan tenggat ga tertulis.",
+      "link": "https://id.linkedin.com/jobs/view/social-media-intern-next-level-internship-at-mekari-4500751078",
+      "status": "perlu dicek",
+      "dicek": "LinkedIn, 16 Des 2026",
+      "fresh_grad": true,
+      "sumber": "LinkedIn",
+      "tipe": "magang",
+      "bidang": [
+        "komunikasi",
+        "semua"
+      ],
+      "jenis_kerja": [
+        "lainnya"
+      ],
+      "wilayah": [
+        "jabodetabek"
+      ]
+    },
+    {
+      "id": "klk-management-trainee-program",
+      "perusahaan": "KLK Indonesia (Kuala Lumpur Kepong)",
+      "program": "Management Trainee Program",
+      "jalur": [],
+      "kategori": "Perkebunan dan agribisnis",
+      "lokasi": "Kalimantan Timur, penempatan Sumatra dan Kalimantan",
+      "untuk": "Lulusan S1 berbagai jurusan sesuai jalur MT",
+      "syarat": [
+        "Jalur Agronomi: Pertanian, Agronomi, Agribisnis, Kehutanan",
+        "Jalur Mill Engineering: Teknik Mesin, Kimia, Elektro, Instrumentasi, Lingkungan",
+        "Jalur Sustainability: Sosial Ekonomi, Pertanian, Lingkungan, Kehutanan, Agroteknologi",
+        "Jalur Humas: Hukum, HI, Ilmu Sosial, Komunikasi, Ilmu Politik",
+        "Jalur HR: Hukum, Psikologi, Manajemen",
+        "Jalur Internal Audit: Keuangan, Akuntansi, Perbankan, Sistem Informasi",
+        "Jalur Refinery: Teknik Mesin, Teknik Industri, Teknik Kelautan",
+        "Usia maksimal 26 tahun",
+        "IPK minimal 3,00 (jalur Mill minimal 3,30)",
+        "Bersedia ditempatkan di Sumatra dan Kalimantan"
+      ],
+      "dibuka": "2026-12-15",
+      "deadline": "2027-01-15",
+      "catatan": "Penuh waktu. Daftar lewat kuesioner pelamar di iklan. Tayang 15 Des 2026. Gaji ga tertulis.",
+      "link": "https://id.linkedin.com/jobs/view/management-trainee-program-at-klk-indonesia-4501446108",
+      "status": "perlu dicek",
+      "dicek": "LinkedIn, 16 Des 2026",
+      "fresh_grad": true,
+      "sumber": "LinkedIn",
+      "tipe": "penuh waktu",
+      "bidang": [
+        "pertanian",
+        "teknik",
+        "sosial",
+        "hukum",
+        "komunikasi",
+        "akuntansi",
+        "bisnis"
+      ],
+      "jenis_kerja": [
+        "mt"
+      ],
+      "wilayah": [
+        "sumatera",
+        "kalimantan"
+      ]
+    },
+    {
+      "id": "powerchina-huadong-geology-engineer",
+      "perusahaan": "PowerChina Huadong Engineering Corporation",
+      "program": "Geology Engineer",
+      "jalur": [],
+      "kategori": "Konsultan teknik dan geoteknik",
+      "lokasi": "Kalimantan Timur, dinas ke proyek di Indonesia",
+      "untuk": "Lulusan S1 Teknik Geologi, Geologi, atau Geoteknik",
+      "syarat": [
+        "S1 Teknik Geologi, Geologi Teknik, Geologi, Geoteknik, atau terkait",
+        "Minimal 2 tahun pengalaman, tapi tertulis fresh graduate dengan skill teknis kuat juga dipertimbangkan",
+        "Mahir AutoCAD (penampang, peta geologi)",
+        "Siap kerja lapangan",
+        "Bahasa Inggris dasar jadi nilai tambah"
+      ],
+      "dibuka": null,
+      "deadline": null,
+      "catatan": "Penuh waktu. Gaji Rp10-15 juta per bulan. Pemetaan geologi, logging bor, dukungan proyek PLTA, bendungan, terowongan. Tayang sekitar 14 Des 2026. Tenggat ga tertulis.",
+      "link": "https://id.jobstreet.com/id/job/96489255",
+      "status": "perlu dicek",
+      "dicek": "JobStreet, 16 Des 2026",
+      "fresh_grad": true,
+      "sumber": "JobStreet",
+      "tipe": "penuh waktu",
+      "bidang": [
+        "teknik",
+        "sains"
+      ],
+      "jenis_kerja": [
+        "teknik"
+      ],
+      "wilayah": [
+        "kalimantan"
       ]
     }
   ]
